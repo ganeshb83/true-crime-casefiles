@@ -1,0 +1,16 @@
+{
+  "status": "ready",
+  "generated_at": "2026-12-26T08:27:32.359799+00:00",
+  "visitors": 2,
+  "pageviews": 25,
+  "country_window_days": 30,
+  "minimum_country_visitors": 5,
+  "countries": [],
+  "country_presence": [
+    "AU"
+  ],
+  "city_window_days": 30,
+  "minimum_city_visitors": 5,
+  "cities": [],
+  "ai_referrals": []
+}

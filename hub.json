@@ -1,0 +1,27 @@
+{
+  "status": "ready",
+  "generated_at": "2026-12-26T08:27:32.359799+00:00",
+  "visitors": 9,
+  "pageviews": 63,
+  "country_window_days": 30,
+  "minimum_country_visitors": 5,
+  "countries": [
+    {
+      "code": "AU",
+      "visitors": 6
+    }
+  ],
+  "country_presence": [
+    "AU"
+  ],
+  "city_window_days": 30,
+  "minimum_city_visitors": 5,
+  "cities": [
+    {
+      "code": "AU",
+      "city": "Sydney",
+      "visitors": 6
+    }
+  ],
+  "ai_referrals": []
+}
