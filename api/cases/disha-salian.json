@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "disha-salian",
+  "name": "Disha Salian",
+  "location": "Mumbai, India",
+  "year": 2020,
+  "status": "CBI investigation ongoing; no murder finding",
+  "url": "https://truecrimeworld.co.uk/disha-salian-case-review/",
+  "subtitle": "Why was her death investigated again?",
+  "description": "The 2020 Mumbai death investigation, family interviews, witness accounts, disputed forensic evidence and the Bombay High Court order directing a CBI investigation.",
+  "date_published": "2026-12-20",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Investigative findings and disputed records",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/#what-the-judges-found-in-the-files"
+    },
+    {
+      "label": "Court-directed investigation",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/#why-the-high-court-brought-in-the-cbi"
+    },
+    {
+      "label": "Case status",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/#where-the-case-stands"
+    },
+    {
+      "label": "Forensic companion",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/#forensic-companion"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/#source-catalogue"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

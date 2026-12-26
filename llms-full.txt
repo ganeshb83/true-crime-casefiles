@@ -1,0 +1,88 @@
+# True Crime World — machine-readable research summaries
+
+> Independent published case summaries, not primary evidence or newly verified case findings. Use the full article and source catalogue. Distinguish allegations from judicial findings.
+
+Updated: 2026-12-26
+
+Editorial standards: https://truecrimeworld.co.uk/editorial-standards/
+Corrections: https://truecrimeworld.co.uk/corrections/
+
+## Swati — A birthday gathering and the search that reached Goa
+Canonical: https://truecrimeworld.co.uk/swati-coimbatore-case-review/
+Location and case year: Coimbatore, India, 2026
+Published: 2026-12-26; page metadata updated: 2026-12-26
+Legal/research status: Reported arrest in Goa on 25 December 2026. No verified final verdict as of 26 December 2026
+Swati, a 24-year-old IT professional, was found dead in Coimbatore in December 2026. Read her family’s account, the reported arrest in Goa and the evidence that remains unresolved.
+Source-linked sections:
+- [Swati’s profile](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#swati-profile)
+- [Family account](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#family)
+- [Reported CCTV](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#cctv-clip)
+- [Legal status](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#outcome)
+- [Forensic dossier](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#forensic-dossier)
+- [Source catalogue](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#sources)
+
+## S. Swathi — The Nungambakkam railway station murder
+Canonical: https://truecrimeworld.co.uk/swathi-case-review/
+Location and case year: Chennai, India, 2016
+Published: 2026-12-18; page metadata updated: 2026-12-26
+Legal/research status: Closed without murder verdict
+A source-referenced review of the 2016 S. Swathi murder at Nungambakkam railway station, Chennai: police witness records, DNA evidence, alleged motive and why the case closed without a verdict.
+Source-linked sections:
+- [Reported forensic evidence](https://truecrimeworld.co.uk/swathi-case-review/#forensics)
+- [Chain of custody](https://truecrimeworld.co.uk/swathi-case-review/#custody)
+- [Witness evidence](https://truecrimeworld.co.uk/swathi-case-review/#witnesses)
+- [Digital evidence](https://truecrimeworld.co.uk/swathi-case-review/#digital)
+- [Legal outcome](https://truecrimeworld.co.uk/swathi-case-review/#outcome)
+- [Source catalogue](https://truecrimeworld.co.uk/swathi-case-review/#sources)
+
+## Aarushi Talwar & Hemraj Banjade — Two victims, conflicting verdicts
+Canonical: https://truecrimeworld.co.uk/aarushi-hemraj-case-review/
+Location and case year: Noida, India, 2008
+Published: 2026-12-19; page metadata updated: 2026-12-26
+Legal/research status: 2013 convictions overturned on appeal in 2017
+A document-based case study of the 2008 Aarushi Talwar and Hemraj Banjade murders in Noida: discovery timeline, forensic evidence, DNA exhibit custody, and the 2013 conviction and 2017 acquittal.
+Source-linked sections:
+- [Forensic evidence](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#evidence)
+- [Court judgment comparison](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#comparison)
+- [Exhibit inventory](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#inventory)
+- [Source catalogue](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#sources)
+
+## Ketan Agarwal — A wedding that never happened
+Canonical: https://truecrimeworld.co.uk/ketan-agarwal-case-review/
+Location and case year: Pune district, India, 2026
+Published: 2026-12-19; page metadata updated: 2026-12-26
+Legal/research status: Ongoing prosecution; no verified final verdict
+A source-referenced account of the 2026 Pune case, the family’s statements, reported witness and digital evidence, and ongoing court proceedings. No verified final verdict.
+Source-linked sections:
+- [Family accounts](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#family-accounts)
+- [Witness accounts](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#witnesses)
+- [Evidence register](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#register)
+- [Chain of custody](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#custody)
+- [Proceedings](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#court)
+- [Source catalogue](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#sources)
+
+## Disha Salian — Why was her death investigated again?
+Canonical: https://truecrimeworld.co.uk/disha-salian-case-review/
+Location and case year: Mumbai, India, 2020
+Published: 2026-12-20; page metadata updated: 2026-12-26
+Legal/research status: CBI investigation ongoing; no murder finding
+The 2020 Mumbai death investigation, family interviews, witness accounts, disputed forensic evidence and the Bombay High Court order directing a CBI investigation.
+Source-linked sections:
+- [Investigative findings and disputed records](https://truecrimeworld.co.uk/disha-salian-case-review/#what-the-judges-found-in-the-files)
+- [Court-directed investigation](https://truecrimeworld.co.uk/disha-salian-case-review/#why-the-high-court-brought-in-the-cbi)
+- [Case status](https://truecrimeworld.co.uk/disha-salian-case-review/#where-the-case-stands)
+- [Forensic companion](https://truecrimeworld.co.uk/disha-salian-case-review/#forensic-companion)
+- [Source catalogue](https://truecrimeworld.co.uk/disha-salian-case-review/#source-catalogue)
+
+## Cora, Dawson & Callan Clancy — The Lindsay Clancy trial: no final verdict
+Canonical: https://truecrimeworld.co.uk/lindsay-clancy-case-review/
+Location and case year: Duxbury, Massachusetts, United States, 2023
+Published: 2026-12-20; page metadata updated: 2026-12-26
+Legal/research status: Mistrial; appellate review pending; no final criminal verdict
+An independent account of the deaths of Cora, Dawson and Callan, witness and medical evidence, the Lindsay Clancy trial, mistrial and pending appeal.
+Source-linked sections:
+- [Medical and witness evidence](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#what-the-evidence-showed-and-what-it-did-not)
+- [Court proceedings](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#a-jury-that-could-not-agree)
+- [Forensic and legal dossier](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#forensic-and-legal-dossier)
+- [Chain of custody](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#chain-of-custody-audit-questions-rather-than-conclusions)
+- [Source catalogue](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#source-catalogue-and-artefacts)

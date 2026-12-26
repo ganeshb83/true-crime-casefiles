@@ -1,0 +1,40 @@
+{
+  "title": "Maharashtra · Pune district",
+  "minZoom": 8,
+  "maxZoom": 13,
+  "fitZoom": 12,
+  "points": [
+    {
+      "name": "Lohagad region",
+      "detail": "Approximate geographic area of the historic fort; not a specific incident site",
+      "coords": [
+        18.709,
+        73.477
+      ],
+      "radius": 1700,
+      "source": "https://en.wikipedia.org/wiki/Lohagad",
+      "sourceName": "Fort geography"
+    },
+    {
+      "name": "Vadgaon Maval",
+      "detail": "Town associated with reported court proceedings",
+      "coords": [
+        18.74045,
+        73.63756
+      ],
+      "source": "https://mapcarta.com/14851782",
+      "sourceName": "Town geography"
+    },
+    {
+      "name": "Pune",
+      "detail": "Regional city context",
+      "coords": [
+        18.5205,
+        73.8565
+      ],
+      "source": "https://mapcarta.com/Pune",
+      "sourceName": "City geography"
+    }
+  ],
+  "context": "Present-day regional map. The shaded region is illustrative, not a surveyed boundary or reconstruction of the incident. No routes or private residences."
+}

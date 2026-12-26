@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "swathi",
+  "name": "S. Swathi",
+  "location": "Chennai, India",
+  "year": 2016,
+  "status": "Closed without murder verdict",
+  "url": "https://truecrimeworld.co.uk/swathi-case-review/",
+  "subtitle": "The Nungambakkam railway station murder",
+  "description": "A source-referenced review of the 2016 S. Swathi murder at Nungambakkam railway station, Chennai: police witness records, DNA evidence, alleged motive and why the case closed without a verdict.",
+  "date_published": "2026-12-18",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Reported forensic evidence",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#forensics"
+    },
+    {
+      "label": "Chain of custody",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#custody"
+    },
+    {
+      "label": "Witness evidence",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#witnesses"
+    },
+    {
+      "label": "Digital evidence",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#digital"
+    },
+    {
+      "label": "Legal outcome",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#outcome"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#sources"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

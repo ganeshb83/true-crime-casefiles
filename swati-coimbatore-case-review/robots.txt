@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://truecrimeworld.co.uk/swati-coimbatore-case-review/sitemap.xml

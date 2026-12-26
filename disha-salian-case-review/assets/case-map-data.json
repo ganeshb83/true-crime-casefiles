@@ -1,0 +1,40 @@
+{
+  "title": "Mumbai · Malad, Kandivali and Borivali",
+  "minZoom": 10,
+  "maxZoom": 15,
+  "fitZoom": 14,
+  "points": [
+    {
+      "name": "Malad",
+      "detail": "Approximate discovery locality; not the residential building",
+      "coords": [
+        19.186,
+        72.849
+      ],
+      "radius": 1000,
+      "source": "https://en.wikipedia.org/wiki/Malad",
+      "sourceName": "Neighbourhood geography"
+    },
+    {
+      "name": "Shatabdi Hospital, Kandivali",
+      "detail": "Reported declaration of death; approximate public facility position",
+      "coords": [
+        19.20944,
+        72.85076
+      ],
+      "source": "https://kaushalya.mahaswayam.gov.in/users/api_findcenter?schemes=",
+      "sourceName": "Maharashtra institution directory"
+    },
+    {
+      "name": "Bhagwati Hospital, Borivali",
+      "detail": "Reported post-mortem; approximate public facility position",
+      "coords": [
+        19.2415,
+        72.8548
+      ],
+      "source": "https://covistan.com/center/584183/BHAGWATI-HOSPITAL-1",
+      "sourceName": "Public facility coordinate reference"
+    }
+  ],
+  "context": "Present-day geographic context. The shaded area is illustrative, not a surveyed boundary or specific discovery point. Hospital positions are approximate public locations. No travel route."
+}

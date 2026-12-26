@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "aarushi-hemraj",
+  "name": "Aarushi Talwar & Hemraj Banjade",
+  "location": "Noida, India",
+  "year": 2008,
+  "status": "2013 convictions overturned on appeal in 2017",
+  "url": "https://truecrimeworld.co.uk/aarushi-hemraj-case-review/",
+  "subtitle": "Two victims, conflicting verdicts",
+  "description": "A document-based case study of the 2008 Aarushi Talwar and Hemraj Banjade murders in Noida: discovery timeline, forensic evidence, DNA exhibit custody, and the 2013 conviction and 2017 acquittal.",
+  "date_published": "2026-12-19",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Forensic evidence",
+      "url": "https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#evidence"
+    },
+    {
+      "label": "Court judgment comparison",
+      "url": "https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#comparison"
+    },
+    {
+      "label": "Exhibit inventory",
+      "url": "https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#inventory"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#sources"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

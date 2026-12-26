@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "lindsay-clancy",
+  "name": "Cora, Dawson & Callan Clancy",
+  "location": "Duxbury, Massachusetts, United States",
+  "year": 2023,
+  "status": "Mistrial; appellate review pending; no final criminal verdict",
+  "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/",
+  "subtitle": "The Lindsay Clancy trial: no final verdict",
+  "description": "An independent account of the deaths of Cora, Dawson and Callan, witness and medical evidence, the Lindsay Clancy trial, mistrial and pending appeal.",
+  "date_published": "2026-12-20",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Medical and witness evidence",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/#what-the-evidence-showed-and-what-it-did-not"
+    },
+    {
+      "label": "Court proceedings",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/#a-jury-that-could-not-agree"
+    },
+    {
+      "label": "Forensic and legal dossier",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/#forensic-and-legal-dossier"
+    },
+    {
+      "label": "Chain of custody",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/#chain-of-custody-audit-questions-rather-than-conclusions"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/#source-catalogue-and-artefacts"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://truecrimeworld.co.uk/swathi-case-review/sitemap.xml

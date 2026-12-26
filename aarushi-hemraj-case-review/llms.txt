@@ -1,0 +1,21 @@
+# Aarushi Talwar and Hemraj Banjade — forensic case study
+
+Part of [True Crime World](https://truecrimeworld.co.uk/).
+
+> Historical document-based analysis of the 2008 Noida double homicide. The trial convictions were overturned by the Allahabad High Court in 2017; two appeals are listed as pending in the official register checked 19 December 2026. This site does not identify a perpetrator.
+
+- [Investigative feature](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#feature-story)
+- [Forensic dossier](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#forensic-dossier)
+- [Detailed judgment-based account](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#story)
+- [Media and CBI context](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#public-context)
+- [Discovery locations and editorial plan](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#location)
+- [Timeline](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#timeline)
+- [DNA exhibit attribution](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#evidence)
+- [Trial and appellate comparison](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#comparison)
+- [Exhibit catalogue](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#inventory)
+- [Methodology](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#methodology)
+- [Sources](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#sources)
+- [Official appeal register](https://www.allahabadhighcourt.in/apps/status_ccms/index.php/pending-sci)
+
+- [Visitor counts and map](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#visitors)
+- [GitHub reader discussion](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#comments)

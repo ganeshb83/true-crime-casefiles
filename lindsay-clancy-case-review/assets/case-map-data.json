@@ -1,0 +1,20 @@
+{
+  "title": "Duxbury, Massachusetts",
+  "minZoom": 8,
+  "maxZoom": 13,
+  "fitZoom": 11,
+  "points": [
+    {
+      "name": "Duxbury",
+      "detail": "General town locality of the family and fatal incident; not the private residence or exact incident site.",
+      "coords": [
+        42.041916,
+        -70.682014
+      ],
+      "radius": 3000,
+      "source": "https://www.latlong.net/place/duxbury-ma-usa-32539.html",
+      "sourceName": "Town centre reference"
+    }
+  ],
+  "context": "General town orientation, not an incident location or route."
+}

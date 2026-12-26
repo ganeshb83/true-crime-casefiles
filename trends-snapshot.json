@@ -1,0 +1,150 @@
+{
+  "retrieved": "2026-12-19",
+  "period": {
+    "start": "2026-06-19",
+    "end": "2026-12-19"
+  },
+  "seed": "murder case",
+  "search_type": "Web Search",
+  "category": "All categories",
+  "sources": {
+    "India": "https://trends.google.com/trends/explore?date=2026-06-19%202026-12-19&geo=IN&q=murder%20case",
+    "Worldwide": "https://trends.google.com/trends/explore?date=2026-06-19%202026-12-19&q=murder%20case"
+  },
+  "method": "Related queries, Rising and Top. Deduplicated case names and corroborated identities with secondary news sources. Excluded ambiguous generic queries and fictional titles. Breakout means growth exceeding 5000%; Top scores are normalized within each geography and not comparable across them. Worldwide includes India. This is not an exhaustive ranking of true crime cases. The cases list contains unpublished candidates only; published_cases preserves historical signals for promoted cases.",
+  "cases": [
+    {
+      "id": "mayank-lohar",
+      "name": "Mayank Lohar case",
+      "place": "Mumbai, India",
+      "year": "2026",
+      "regions": [
+        "India"
+      ],
+      "signals": [
+        "mumbai local murder case — Breakout"
+      ],
+      "top": {},
+      "summary": "A reported homicide investigation concerning Mayank Lohar on a Mumbai suburban railway service. Reporting describes court proceedings and contested evidence.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-local-train-murder-case-accused-claims-unknown-attacker-killed-mayank-lohar-seeks-bail-victims-father-opposes-plea",
+      "focus": "Locate the chargesheet, court orders and the documented provenance of witness and video evidence."
+    },
+    {
+      "id": "bharat-bhushan-tiwari",
+      "name": "Bharat Bhushan Tiwari death inquiry",
+      "place": "Bihar, India",
+      "year": "2026",
+      "regions": [
+        "India"
+      ],
+      "signals": [
+        "bharat tiwari murder case — Breakout"
+      ],
+      "top": {},
+      "summary": "A death following a police encounter in Bihar prompted legal proceedings and an inquiry. The legal classification and accountability questions require documentary verification.",
+      "source": "https://indianexpress.com/article/legal-news/bihar-bharat-bhushan-tiwari-encounter-supreme-court-pil-patna-high-court-10764360/",
+      "focus": "Obtain the inquiry report, charging documents and subsequent court orders."
+    },
+    {
+      "id": "abhiram",
+      "name": "Abhiram case",
+      "place": "Kerala, India",
+      "year": "2026",
+      "regions": [
+        "India",
+        "Worldwide"
+      ],
+      "signals": [
+        "abhiram murder case — Breakout"
+      ],
+      "top": {},
+      "summary": "News coverage describes the investigation into a teenager’s death in Kerala. The research will exercise particular care with juvenile privacy and untested allegations.",
+      "source": "https://www.indiatoday.in/india/kerala/story/thiruvananthapuram-teen-sreekaryam-murder-instagram-lure-relationship-dispute-3031683-2026-11-03",
+      "focus": "Review any lawfully public procedural records, with juvenile privacy and victim-centred reporting as priorities."
+    },
+    {
+      "id": "saurabh-rajput",
+      "name": "Saurabh Rajput case",
+      "place": "Meerut, India",
+      "year": "2025",
+      "regions": [
+        "India"
+      ],
+      "signals": [
+        "muskan murder case — +350%"
+      ],
+      "top": {
+        "India": "drum murder case · 19 (related phrase; attribution is not unique)"
+      },
+      "summary": "A Meerut murder trial resulted in reported convictions in 2026, followed by reported appeals. The research will examine the trial record and current appellate status.",
+      "source": "https://www.moneycontrol.com/city/meerut-blue-drum-murder-allahabad-hc-to-hear-muskan-sahil-s-death-sentence-appeal-on-nov-30-article-14061452.html",
+      "focus": "Retrieve the trial judgment, exhibit list and latest appellate orders."
+    }
+  ],
+  "published_cases": [
+    {
+      "id": "ketan-agarwal",
+      "name": "Ketan Agarwal case",
+      "place": "Pune, India",
+      "year": "2026",
+      "regions": [
+        "India",
+        "Worldwide"
+      ],
+      "signals": [
+        "ketan agarwal — Breakout",
+        "ketan murder case — Breakout"
+      ],
+      "top": {
+        "India": "ketan murder case · 49",
+        "Worldwide": "ketan murder case · 32"
+      },
+      "summary": "A criminal prosecution concerning the death of Ketan Agarwal in Maharashtra. Recent reporting describes proceedings in a sessions court; the allegations have not been independently tested here.",
+      "source": "https://www.freepressjournal.in/pune/ketan-agarwal-murder-even-terrorists-would-not-plan-such-a-murder-ujjwal-nikam-tells-court",
+      "focus": "Obtain the charging documents, court orders and authenticated forensic records.",
+      "publication_status": "published",
+      "case_url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/"
+    },
+    {
+      "id": "disha-salian",
+      "name": "Disha Salian death investigation",
+      "place": "Mumbai, India",
+      "year": "2020",
+      "regions": [
+        "India"
+      ],
+      "signals": [
+        "disha salian — Breakout"
+      ],
+      "top": {},
+      "summary": "A disputed death investigation, not an established murder. Legal reporting describes a Bombay High Court order for a CBI inquiry in September 2026.",
+      "source": "https://www.barandbench.com/amp/story/news/bombay-high-court-orders-cbi-probe-into-disha-salian-death",
+      "focus": "Obtain the original orders, inquiry record and any subsequent official findings. Keep allegations separate from verified conclusions.",
+      "publication_status": "published",
+      "published": "2026-12-20",
+      "url": "https://truecrimeworld.co.uk/disha-salian-case-review/"
+    },
+    {
+      "id": "lindsay-clancy",
+      "name": "Lindsay Clancy trial",
+      "place": "Massachusetts, United States",
+      "year": "2023",
+      "regions": [
+        "Worldwide"
+      ],
+      "signals": [
+        "lindsay clancy case — Breakout",
+        "lindsay clancy trial — Breakout"
+      ],
+      "top": {
+        "Worldwide": "clancy murder case · 53"
+      },
+      "summary": "A Massachusetts criminal trial ended in a mistrial in September 2026. The next research step is to confirm the latest procedural status and examine the competing legal arguments.",
+      "source": "https://www.investing.com/news/world-news/lindsay-clancy-loses-bid-to-dismiss-murder-charges-retrial-looms-5013107",
+      "focus": "Locate public judicial rulings, trial materials and current docket entries. Protect the privacy of children and avoid speculation.",
+      "publication_status": "published",
+      "published": "2026-12-20",
+      "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/"
+    }
+  ]
+}

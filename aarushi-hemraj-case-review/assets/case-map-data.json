@@ -1,0 +1,20 @@
+{
+  "title": "Noida · Sector 25",
+  "minZoom": 11,
+  "maxZoom": 14,
+  "fitZoom": 14,
+  "points": [
+    {
+      "name": "Sector 25, Noida",
+      "detail": "Approximate neighbourhood associated with the two discoveries; not the former dwelling",
+      "coords": [
+        28.583,
+        77.34
+      ],
+      "radius": 800,
+      "source": "https://www.coordinatesfinder.com/coordinates/649448-sector-25-noida",
+      "sourceName": "Sector-level geographic reference"
+    }
+  ],
+  "context": "Present-day neighbourhood context only. The highlighted area is not a surveyed boundary or the individual residence. The separate diagram below is not a street map."
+}

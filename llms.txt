@@ -1,0 +1,30 @@
+# True Crime World
+> Independent documentary and forensic case studies, with a research focus on India and worldwide. The collection distinguishes allegations, reported evidence, interpretation, and judicial findings. It is not a judicial determination or independent forensic laboratory review.
+
+## Case studies
+- [Swati — A birthday gathering and the search that reached Goa](https://truecrimeworld.co.uk/swati-coimbatore-case-review/): Reported arrest in Goa on 25 December 2026. No verified final verdict as of 26 December 2026.
+- [S. Swathi — The Nungambakkam railway station murder](https://truecrimeworld.co.uk/swathi-case-review/): Closed without murder verdict.
+- [Aarushi Talwar & Hemraj Banjade — Two victims, conflicting verdicts](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/): 2013 convictions overturned on appeal in 2017.
+- [Ketan Agarwal — A wedding that never happened](https://truecrimeworld.co.uk/ketan-agarwal-case-review/): Ongoing prosecution; no verified final verdict.
+- [Disha Salian — Why was her death investigated again?](https://truecrimeworld.co.uk/disha-salian-case-review/): CBI investigation ongoing; no murder finding.
+- [Cora, Dawson & Callan Clancy — The Lindsay Clancy trial: no final verdict](https://truecrimeworld.co.uk/lindsay-clancy-case-review/): Mistrial; appellate review pending; no final criminal verdict.
+- [Machine-readable case index](https://truecrimeworld.co.uk/case-index.json)
+
+For evidence and source context, consult each original dossier. Allegations are not judicial findings.
+
+## Research queue (not completed case studies)
+- [Trend shortlist and methodology](https://truecrimeworld.co.uk/#trending)
+- [Google Trends snapshot JSON](https://truecrimeworld.co.uk/trends-snapshot.json): India and worldwide, 19 June–19 December 2026. Identifiable related queries for “murder case”; not a comprehensive ranking. Work-in-progress pages contain only research status and source leads, not findings.
+
+- The live Google Trends embeds and links compute the trailing six calendar months dynamically. The manually reviewed candidate snapshot remains date-stamped; it does not claim newly verified cases.
+
+## Editorial methodology and feedback
+- [Forensic case study research guide](https://truecrimeworld.co.uk/#research-guide)
+- [Public reader discussion and sourced corrections](https://github.com/ganeshb83/true-crime-casefiles/discussions/1)
+
+## Machine-readable research resources
+- [Combined case summaries](https://truecrimeworld.co.uk/llms-full.txt)
+- [JSON case directory](https://truecrimeworld.co.uk/api/cases.json)
+- [RSS case updates](https://truecrimeworld.co.uk/feed.xml)
+- [Editorial standards](https://truecrimeworld.co.uk/editorial-standards/)
+- [Corrections](https://truecrimeworld.co.uk/corrections/)

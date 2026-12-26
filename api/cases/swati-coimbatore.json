@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "swati-coimbatore",
+  "name": "Swati",
+  "location": "Coimbatore, India",
+  "year": 2026,
+  "status": "Reported arrest in Goa on 25 December 2026. No verified final verdict as of 26 December 2026",
+  "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/",
+  "subtitle": "A birthday gathering and the search that reached Goa",
+  "description": "Swati, a 24-year-old IT professional, was found dead in Coimbatore in December 2026. Read her family’s account, the reported arrest in Goa and the evidence that remains unresolved.",
+  "date_published": "2026-12-26",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Swati’s profile",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#swati-profile"
+    },
+    {
+      "label": "Family account",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#family"
+    },
+    {
+      "label": "Reported CCTV",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#cctv-clip"
+    },
+    {
+      "label": "Legal status",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#outcome"
+    },
+    {
+      "label": "Forensic dossier",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#forensic-dossier"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/swati-coimbatore-case-review/#sources"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

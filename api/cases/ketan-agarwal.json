@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "ketan-agarwal",
+  "name": "Ketan Agarwal",
+  "location": "Pune district, India",
+  "year": 2026,
+  "status": "Ongoing prosecution; no verified final verdict",
+  "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/",
+  "subtitle": "A wedding that never happened",
+  "description": "A source-referenced account of the 2026 Pune case, the family’s statements, reported witness and digital evidence, and ongoing court proceedings. No verified final verdict.",
+  "date_published": "2026-12-19",
+  "date_modified": "2026-12-26",
+  "sections": [
+    {
+      "label": "Family accounts",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#family-accounts"
+    },
+    {
+      "label": "Witness accounts",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#witnesses"
+    },
+    {
+      "label": "Evidence register",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#register"
+    },
+    {
+      "label": "Chain of custody",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#custody"
+    },
+    {
+      "label": "Proceedings",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#court"
+    },
+    {
+      "label": "Source catalogue",
+      "url": "https://truecrimeworld.co.uk/ketan-agarwal-case-review/#sources"
+    }
+  ],
+  "publisher": "True Crime World",
+  "editorial_standards": "https://truecrimeworld.co.uk/editorial-standards/",
+  "corrections": "https://truecrimeworld.co.uk/corrections/",
+  "scope": "Publication summary; consult the full case study and source records. Allegations are not judicial findings."
+}

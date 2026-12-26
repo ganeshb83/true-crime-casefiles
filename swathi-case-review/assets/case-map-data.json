@@ -1,0 +1,30 @@
+{
+  "title": "Chennai · Nungambakkam and Choolaimedu",
+  "minZoom": 11,
+  "maxZoom": 15,
+  "fitZoom": 15,
+  "points": [
+    {
+      "name": "Nungambakkam railway station",
+      "detail": "Public station associated with the case",
+      "coords": [
+        13.065363,
+        80.232742
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nungambakkam_railway_station",
+      "sourceName": "Station geography"
+    },
+    {
+      "name": "Choolaimedu",
+      "detail": "Approximate residential and lodging locality; not an individual address",
+      "coords": [
+        13.063,
+        80.228
+      ],
+      "radius": 650,
+      "source": "https://en.wikipedia.org/wiki/Choolaimedu",
+      "sourceName": "Locality geography"
+    }
+  ],
+  "context": "Present-day street map, not a 2016 scene reconstruction. The shaded area is illustrative neighbourhood context, not a surveyed boundary. No routes or private addresses."
+}
