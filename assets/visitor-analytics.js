@@ -1,9 +1,11 @@
 (() => {
   "use strict";
   const $ = id => document.getElementById(id);
-  const consentKey = "truecrime-hub:analytics-consent:v3";
-  const legacyCountryConsentKey = "truecrime-hub:analytics-consent:v2";
-  const anonymousKey = "truecrime-hub:anonymous-browser:v1";
+  const moduleUrl = document.currentScript;
+  const scope = moduleUrl.dataset.scope || "truecrime-hub";
+  const consentKey = scope + ":analytics-consent:v3";
+  const legacyCountryConsentKey = scope + ":analytics-consent:v2";
+  const anonymousKey = scope + ":anonymous-browser:v1";
   const referralConsentKey = consentKey+":ai-referral:v1";
   let config, sent = false, memoryConsent = null, referralChoice=false;
   const get = k => { try { return localStorage.getItem(k); } catch { return null; } };
@@ -66,7 +68,7 @@
       // Public write-only token; never collect identity, form content, full referring URLs or session recordings.
       const response=await fetch(config.ingestHost+"/i/v0/e/",{
         method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,credentials:"omit",referrerPolicy:"no-referrer",
-        body:JSON.stringify({api_key:config.projectToken,event:"truecrime_hub_pageview",distinct_id:id,properties:{site:"true-crime-casefiles",city_aggregate_consent:true,country_presence_consent_v3:true,...aiReferralProperties(),$process_person_profile:false}})
+        body:JSON.stringify({api_key:config.projectToken,event:moduleUrl.dataset.event || "truecrime_hub_pageview",distinct_id:id,properties:{site:moduleUrl.dataset.site || "true-crime-casefiles",city_aggregate_consent:true,country_presence_consent_v3:true,...aiReferralProperties(),$process_person_profile:false}})
       });
       if(!response.ok)throw Error("Ingestion error");
       confirmed=true;
@@ -91,7 +93,7 @@
   controls();
   async function map(stats) {
     const ns="http://www.w3.org/2000/svg", svg=$("visitor-map");
-    const shapes=await fetch("assets/world-map.json").then(r=>{if(!r.ok)throw Error();return r.json()});
+    const shapes=await fetch(new URL("world-map.json", moduleUrl.src)).then(r=>{if(!r.ok)throw Error();return r.json()});
     const visits=new Map((stats?.countries||[]).filter(x=>/^[A-Z]{2}$/.test(x.code)&&Number.isInteger(x.visitors)&&x.visitors>=5).map(x=>[x.code,x.visitors]));
     const presence=new Set((stats?.country_presence||[]).filter(x=>typeof x==="string"&&/^[A-Z]{2}$/.test(x)));
     for(const code of visits.keys())presence.add(code);
@@ -131,7 +133,7 @@
     if(!cities.length)return;
     // Coordinates are from a public gazetteer, never from individual events.
     let places;
-    try{places=await fetch("assets/city-centres.json").then(r=>{if(!r.ok)throw Error();return r.json()})}
+    try{places=await fetch(new URL("city-centres.json", moduleUrl.src)).then(r=>{if(!r.ok)throw Error();return r.json()})}
     catch{$("city-status").textContent+=" City markers could not load; the table remains available.";return;}
     const norm=s=>s.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().trim();
     let plotted=0;

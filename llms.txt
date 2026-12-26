@@ -20,7 +20,7 @@ For evidence and source context, consult each original dossier. Allegations are 
 
 ## Editorial methodology and feedback
 - [Forensic case study research guide](https://truecrimeworld.co.uk/#research-guide)
-- [Public reader discussion and sourced corrections](https://github.com/ganeshb83/true-crime-casefiles/discussions/1)
+- [Submit a sourced correction](https://truecrimeworld.co.uk/corrections/)
 
 ## Machine-readable research resources
 - [Combined case summaries](https://truecrimeworld.co.uk/llms-full.txt)

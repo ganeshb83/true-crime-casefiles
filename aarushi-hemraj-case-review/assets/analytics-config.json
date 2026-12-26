@@ -1,1 +1,8 @@
-{"projectId":829200,"projectToken":"phc_trc3DFFpogay2ezPpjqExYa5DSPJQskndssN2od2iekR","ingestHost":"https://us.i.posthog.com","statsUrl":"https://raw.githubusercontent.com/ganeshb83/aarushi-hemraj-case-review/analytics-data/visitor-stats.json","minimumCountryVisitors":5,"countryPresenceConsentVersion":3}
+{
+  "projectId": 829200,
+  "projectToken": "phc_trc3DFFpogay2ezPpjqExYa5DSPJQskndssN2od2iekR",
+  "ingestHost": "https://us.i.posthog.com",
+  "statsUrl": "https://raw.githubusercontent.com/ganeshb83/true-crime-casefiles/analytics-data/aarushi-hemraj-case-review.json",
+  "minimumCountryVisitors": 5,
+  "countryPresenceConsentVersion": 3
+}
