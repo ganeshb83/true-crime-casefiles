@@ -1,7 +1,9 @@
 # True Crime World | Swati
 
-Research cutoff 26 December 2026. Police reportedly arrested Sanjay in Goa. No verified final verdict.
+Research cutoff 28 December 2026. R. Sanjay was remanded to judicial custody until 7 January 2027; on 28 December a magistrate reportedly granted three days of police custody. The investigation is ongoing; no finding of guilt or verified final verdict.
 
 - [Feature](https://truecrimeworld.co.uk/swati-coimbatore-case-review/)
 - [Evidence dossier](https://truecrimeworld.co.uk/swati-coimbatore-case-review/evidence-dossier.html)
-- [Source register](https://truecrimeworld.co.uk/swati-coimbatore-case-review/research/source-register.json)
+- [Source register](https://github.com/ganeshb83/swati-coimbatore-case-review/blob/main/research/source-register.json)
+- [12-beat storyboard](https://truecrimeworld.co.uk/swati-coimbatore-case-review/research/storyboard.html)
+
