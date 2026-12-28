@@ -14,22 +14,6 @@
   "method": "Related queries, Rising and Top. Deduplicated case names and corroborated identities with secondary news sources. Excluded ambiguous generic queries and fictional titles. Breakout means growth exceeding 5000%; Top scores are normalized within each geography and not comparable across them. Worldwide includes India. This is not an exhaustive ranking of true crime cases. The cases list contains unpublished candidates only; published_cases preserves historical signals for promoted cases.",
   "cases": [
     {
-      "id": "mayank-lohar",
-      "name": "Mayank Lohar case",
-      "place": "Mumbai, India",
-      "year": "2026",
-      "regions": [
-        "India"
-      ],
-      "signals": [
-        "mumbai local murder case — Breakout"
-      ],
-      "top": {},
-      "summary": "A reported homicide investigation concerning Mayank Lohar on a Mumbai suburban railway service. Reporting describes court proceedings and contested evidence.",
-      "source": "https://www.freepressjournal.in/mumbai/mumbai-local-train-murder-case-accused-claims-unknown-attacker-killed-mayank-lohar-seeks-bail-victims-father-opposes-plea",
-      "focus": "Locate the chargesheet, court orders and the documented provenance of witness and video evidence."
-    },
-    {
       "id": "bharat-bhushan-tiwari",
       "name": "Bharat Bhushan Tiwari death inquiry",
       "place": "Bihar, India",
@@ -145,6 +129,23 @@
       "publication_status": "published",
       "published": "2026-12-20",
       "url": "https://truecrimeworld.co.uk/lindsay-clancy-case-review/"
+    },
+    {
+      "id": "mayank-lohar",
+      "name": "Mayank Lohar case",
+      "place": "Mumbai, India",
+      "year": "2026",
+      "regions": [
+        "India"
+      ],
+      "signals": [
+        "mumbai local murder case — Breakout"
+      ],
+      "top": {},
+      "summary": "A reported homicide investigation concerning Mayank Lohar on a Mumbai suburban railway service. Reporting describes court proceedings and contested evidence.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-local-train-murder-case-accused-claims-unknown-attacker-killed-mayank-lohar-seeks-bail-victims-father-opposes-plea",
+      "focus": "Locate the chargesheet, court orders and the documented provenance of witness and video evidence.",
+      "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/"
     }
   ]
 }

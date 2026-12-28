@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "cases": [
+    {
+      "id": "mayank-lohar",
+      "name": "Mayank Lohar",
+      "location": "Mumbai, India",
+      "year": 2026,
+      "status": "Bail decision reserved",
+      "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/",
+      "subtitle": "The last local home",
+      "description": "Follow Mayank’s journey home, the response at Borivali and the disputed evidence before the sessions court.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "sections": [
+        {
+          "label": "The people",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#profiles"
+        },
+        {
+          "label": "Rain at the compartment door",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#last-train"
+        },
+        {
+          "label": "The stretcher and the second call",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#borivali"
+        },
+        {
+          "label": "From a fast-track request to a reserved bail order",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#court"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "lakshmanan-pudukkottai",
+      "name": "N. Lakshmanan",
+      "location": "Pudukkottai, India",
+      "year": 2026,
+      "status": "Judicial remand reported",
+      "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/",
+      "subtitle": "The makeup artist who stopped answering",
+      "description": "Follow the Chennai makeup artist’s work, the discovery at Pulvayal and the first week of the police investigation.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "sections": [
+        {
+          "label": "The people",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#profiles"
+        },
+        {
+          "label": "The call that went unanswered",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#discovery"
+        },
+        {
+          "label": "Three teams and a search for footage",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#camera-inquiry"
+        },
+        {
+          "label": "The first court appearance",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#judicial-remand"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#sources"
+        }
+      ]
+    },
     {
       "id": "dashwant",
       "name": "A seven-year-old girl and S. Sarala",

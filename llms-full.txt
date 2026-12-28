@@ -2,7 +2,7 @@
 
 > Independent published case summaries, not primary evidence or newly verified case findings. Use the full article and source catalogue. Distinguish allegations from judicial findings.
 
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 Editorial standards: https://truecrimeworld.co.uk/editorial-standards/
 Corrections: https://truecrimeworld.co.uk/corrections/
@@ -134,3 +134,33 @@ Source-linked sections:
 - [Sources and corrections](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#sources)
 - [The people](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#profiles)
 - [Public case locations](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#case-map)
+
+## Mayank Lohar — The last local home
+Canonical: https://truecrimeworld.co.uk/mayank-lohar-case-review/
+Location and case year: Mumbai, India, 2026
+Published: 2026-12-29; page metadata updated: 2026-12-29
+Legal/research status: Bail decision reserved
+Follow Mayank’s journey home, the response at Borivali and the disputed evidence before the sessions court.
+Source-linked sections:
+- [The people](https://truecrimeworld.co.uk/mayank-lohar-case-review/#profiles)
+- [Rain at the compartment door](https://truecrimeworld.co.uk/mayank-lohar-case-review/#last-train)
+- [The stretcher and the second call](https://truecrimeworld.co.uk/mayank-lohar-case-review/#borivali)
+- [From a fast-track request to a reserved bail order](https://truecrimeworld.co.uk/mayank-lohar-case-review/#court)
+- [Places in the case](https://truecrimeworld.co.uk/mayank-lohar-case-review/#case-map)
+- [Evidence dossier](https://truecrimeworld.co.uk/mayank-lohar-case-review/#evidence-summary)
+- [Sources and corrections](https://truecrimeworld.co.uk/mayank-lohar-case-review/#sources)
+
+## N. Lakshmanan — The makeup artist who stopped answering
+Canonical: https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/
+Location and case year: Pudukkottai, India, 2026
+Published: 2026-12-29; page metadata updated: 2026-12-29
+Legal/research status: Judicial remand reported
+Follow the Chennai makeup artist’s work, the discovery at Pulvayal and the first week of the police investigation.
+Source-linked sections:
+- [The people](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#profiles)
+- [The call that went unanswered](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#discovery)
+- [Three teams and a search for footage](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#camera-inquiry)
+- [The first court appearance](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#judicial-remand)
+- [Places in the case](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#case-map)
+- [Evidence dossier](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#evidence-summary)
+- [Sources and corrections](https://truecrimeworld.co.uk/lakshmanan-pudukkottai-case-review/#sources)
