@@ -2,6 +2,48 @@
   "updated": "2026-12-28",
   "cases": [
     {
+      "id": "dashwant",
+      "name": "A seven-year-old girl and S. Sarala",
+      "location": "Chennai, India",
+      "year": 2017,
+      "status": "Dashwanth acquitted in both cases",
+      "url": "https://truecrimeworld.co.uk/dashwant-case-review/",
+      "subtitle": "A missing child. A second death. Two acquittals.",
+      "description": "Follow the search for a missing child, the separate investigation into S. Sarala’s death and the court decisions that led to two acquittals.",
+      "date_published": "2026-12-28",
+      "date_modified": "2026-12-28",
+      "sections": [
+        {
+          "label": "The people",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#profiles"
+        },
+        {
+          "label": "The arrest",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#arrest"
+        },
+        {
+          "label": "Sarala’s case",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#sarala-case"
+        },
+        {
+          "label": "The Supreme Court ruling",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#trial"
+        },
+        {
+          "label": "Case map",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#dossier"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/dashwant-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "swati-coimbatore",
       "name": "Swati",
       "location": "Coimbatore, India",
