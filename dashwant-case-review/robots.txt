@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truecrimeworld.co.uk/dashwant-case-review/sitemap.xml
