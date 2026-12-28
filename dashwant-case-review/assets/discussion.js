@@ -1,4 +1,4 @@
-/* True Crime World: automatically load the shared repository discussion on standalone pages. */
+/* True Crime World: automatically load the configured repository discussion on standalone pages. */
 (() => {
   const section = document.querySelector('[data-tc-discussion]');
   if (!section) return;
@@ -14,7 +14,8 @@
   const settings = {
     repo: section.dataset.repo, 'repo-id': section.dataset.repoId,
     category: section.dataset.category, 'category-id': section.dataset.categoryId,
-    mapping: 'number', term: section.dataset.term, strict: section.dataset.strict,
+    mapping: section.dataset.mapping || 'pathname', strict: section.dataset.strict,
+    ...(section.dataset.term ? { term: section.dataset.term } : {}),
     'reactions-enabled': '1', 'emit-metadata': '0', 'input-position': 'top',
     theme: 'dark', lang: 'en', loading: 'eager'
   };
