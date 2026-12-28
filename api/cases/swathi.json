@@ -7,9 +7,9 @@
   "status": "Closed without murder verdict",
   "url": "https://truecrimeworld.co.uk/swathi-case-review/",
   "subtitle": "The Nungambakkam railway station murder",
-  "description": "A source-referenced review of the 2016 S. Swathi murder at Nungambakkam railway station, Chennai: police witness records, DNA evidence, alleged motive and why the case closed without a verdict.",
+  "description": "The murder case closed without a verdict after the only accused died in custody.",
   "date_published": "2026-12-18",
-  "date_modified": "2026-12-26",
+  "date_modified": "2026-12-28",
   "sections": [
     {
       "label": "Reported forensic evidence",
@@ -34,6 +34,18 @@
     {
       "label": "Source catalogue",
       "url": "https://truecrimeworld.co.uk/swathi-case-review/#sources"
+    },
+    {
+      "label": "The selected WhatsApp exchanges",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#sms-whatsapp"
+    },
+    {
+      "label": "The people",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#profiles"
+    },
+    {
+      "label": "Public case locations",
+      "url": "https://truecrimeworld.co.uk/swathi-case-review/#case-map"
     }
   ],
   "publisher": "True Crime World",

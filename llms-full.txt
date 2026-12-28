@@ -13,20 +13,21 @@ Location and case year: Chennai, India, 2017
 Published: 2026-12-28; page metadata updated: 2026-12-28
 Legal/research status: Dashwanth acquitted in both cases
 Follow the search for a missing child, the separate investigation into S. Sarala’s death and the court decisions that led to two acquittals.
-- The people: https://truecrimeworld.co.uk/dashwant-case-review/#profiles
-- The arrest: https://truecrimeworld.co.uk/dashwant-case-review/#arrest
-- Sarala’s case: https://truecrimeworld.co.uk/dashwant-case-review/#sarala-case
-- The Supreme Court ruling: https://truecrimeworld.co.uk/dashwant-case-review/#trial
-- Case map: https://truecrimeworld.co.uk/dashwant-case-review/#case-map
-- Evidence dossier: https://truecrimeworld.co.uk/dashwant-case-review/#dossier
-- Sources and corrections: https://truecrimeworld.co.uk/dashwant-case-review/#sources
+Source-linked sections:
+- [The people](https://truecrimeworld.co.uk/dashwant-case-review/#profiles)
+- [The arrest](https://truecrimeworld.co.uk/dashwant-case-review/#arrest)
+- [Sarala’s case](https://truecrimeworld.co.uk/dashwant-case-review/#sarala-case)
+- [The Supreme Court ruling](https://truecrimeworld.co.uk/dashwant-case-review/#trial)
+- [Case map](https://truecrimeworld.co.uk/dashwant-case-review/#case-map)
+- [Evidence dossier](https://truecrimeworld.co.uk/dashwant-case-review/#dossier)
+- [Sources and corrections](https://truecrimeworld.co.uk/dashwant-case-review/#sources)
 
 ## Swati — A birthday gathering and the search that reached Goa
 Canonical: https://truecrimeworld.co.uk/swati-coimbatore-case-review/
 Location and case year: Coimbatore, India, 2026
-Published: 2026-12-26; page metadata updated: 2026-12-26
-Legal/research status: Reported arrest in Goa on 25 December 2026. No verified final verdict as of 26 December 2026
-Swati, a 24-year-old IT professional, was found dead in Coimbatore in December 2026. Read her family’s account, the reported arrest in Goa and the evidence that remains unresolved.
+Published: 2026-12-26; page metadata updated: 2026-12-28
+Legal/research status: R. Sanjay remanded to judicial custody until 7 January 2027; investigation ongoing. No verified final verdict as of 28 December 2026
+Swati wanted her family to meet the man she had been seeing. After her death, the investigation moved from a neighbourhood search in Coimbatore to a detention in Goa and a remand hearing back home.
 Source-linked sections:
 - [Swati’s profile](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#swati-profile)
 - [Family account](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#family)
@@ -34,13 +35,18 @@ Source-linked sections:
 - [Legal status](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#outcome)
 - [Forensic dossier](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#forensic-dossier)
 - [Source catalogue](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#sources)
+- [The parallel searches](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#search)
+- [Medical outcome](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#medical-outcome)
+- [The remand hearing](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#investigation)
+- [The people](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/swati-coimbatore-case-review/#case-map)
 
 ## S. Swathi — The Nungambakkam railway station murder
 Canonical: https://truecrimeworld.co.uk/swathi-case-review/
 Location and case year: Chennai, India, 2016
-Published: 2026-12-18; page metadata updated: 2026-12-26
+Published: 2026-12-18; page metadata updated: 2026-12-28
 Legal/research status: Closed without murder verdict
-A source-referenced review of the 2016 S. Swathi murder at Nungambakkam railway station, Chennai: police witness records, DNA evidence, alleged motive and why the case closed without a verdict.
+The murder case closed without a verdict after the only accused died in custody.
 Source-linked sections:
 - [Reported forensic evidence](https://truecrimeworld.co.uk/swathi-case-review/#forensics)
 - [Chain of custody](https://truecrimeworld.co.uk/swathi-case-review/#custody)
@@ -48,25 +54,33 @@ Source-linked sections:
 - [Digital evidence](https://truecrimeworld.co.uk/swathi-case-review/#digital)
 - [Legal outcome](https://truecrimeworld.co.uk/swathi-case-review/#outcome)
 - [Source catalogue](https://truecrimeworld.co.uk/swathi-case-review/#sources)
+- [The selected WhatsApp exchanges](https://truecrimeworld.co.uk/swathi-case-review/#sms-whatsapp)
+- [The people](https://truecrimeworld.co.uk/swathi-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/swathi-case-review/#case-map)
 
-## Aarushi Talwar & Hemraj Banjade — Two victims, conflicting verdicts
+## Aarushi Talwar & Hemraj Banjade — A birthday camera, two discoveries and a prosecution tested on appeal
 Canonical: https://truecrimeworld.co.uk/aarushi-hemraj-case-review/
 Location and case year: Noida, India, 2008
-Published: 2026-12-19; page metadata updated: 2026-12-26
+Published: 2026-12-19; page metadata updated: 2026-12-28
 Legal/research status: 2013 convictions overturned on appeal in 2017
-A document-based case study of the 2008 Aarushi Talwar and Hemraj Banjade murders in Noida: discovery timeline, forensic evidence, DNA exhibit custody, and the 2013 conviction and 2017 acquittal.
+The 2013 convictions were overturned in 2017. Two sets of related appeals were listed as pending at the Supreme Court.
 Source-linked sections:
 - [Forensic evidence](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#evidence)
 - [Court judgment comparison](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#comparison)
 - [Exhibit inventory](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#inventory)
 - [Source catalogue](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#sources)
+- [The two CBI inquiries](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#the-cbi-investigations)
+- [How the High Court tested the exhibits](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#aarushi-appellate-exhibits)
+- [The acquittal and related appeals](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#aarushi-appeals)
+- [The people](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/aarushi-hemraj-case-review/#case-map)
 
 ## Ketan Agarwal — A wedding that never happened
 Canonical: https://truecrimeworld.co.uk/ketan-agarwal-case-review/
 Location and case year: Pune district, India, 2026
-Published: 2026-12-19; page metadata updated: 2026-12-26
+Published: 2026-12-19; page metadata updated: 2026-12-28
 Legal/research status: Ongoing prosecution; no verified final verdict
-A source-referenced account of the 2026 Pune case, the family’s statements, reported witness and digital evidence, and ongoing court proceedings. No verified final verdict.
+The reported prosecution is ongoing. No final verdict or outcome of the reported December bail proceedings was verified.
 Source-linked sections:
 - [Family accounts](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#family-accounts)
 - [Witness accounts](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#witnesses)
@@ -74,29 +88,49 @@ Source-linked sections:
 - [Chain of custody](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#custody)
 - [Proceedings](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#court)
 - [Source catalogue](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#sources)
+- [The earlier birthday plans](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#before-the-fort)
+- [The family call and rescue](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#chapter-2)
+- [Camera records and witness reports](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#chapter-3)
+- [The evidence copying order](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#chapter-4)
+- [The people](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/ketan-agarwal-case-review/#case-map)
 
-## Disha Salian — Why was her death investigated again?
+## Disha Salian — Why her death was investigated again
 Canonical: https://truecrimeworld.co.uk/disha-salian-case-review/
 Location and case year: Mumbai, India, 2020
-Published: 2026-12-20; page metadata updated: 2026-12-26
+Published: 2026-12-20; page metadata updated: 2026-12-28
 Legal/research status: CBI investigation ongoing; no murder finding
-The 2020 Mumbai death investigation, family interviews, witness accounts, disputed forensic evidence and the Bombay High Court order directing a CBI investigation.
+A fresh CBI investigation was ordered and an FIR was reported. The court made no murder finding.
 Source-linked sections:
 - [Investigative findings and disputed records](https://truecrimeworld.co.uk/disha-salian-case-review/#what-the-judges-found-in-the-files)
 - [Court-directed investigation](https://truecrimeworld.co.uk/disha-salian-case-review/#why-the-high-court-brought-in-the-cbi)
 - [Case status](https://truecrimeworld.co.uk/disha-salian-case-review/#where-the-case-stands)
 - [Forensic companion](https://truecrimeworld.co.uk/disha-salian-case-review/#forensic-companion)
 - [Source catalogue](https://truecrimeworld.co.uk/disha-salian-case-review/#source-catalogue)
+- [The gathering and hospital record](https://truecrimeworld.co.uk/disha-salian-case-review/#chapter-2)
+- [The overnight records](https://truecrimeworld.co.uk/disha-salian-case-review/#chapter-3)
+- [Post-mortem and laboratory correspondence](https://truecrimeworld.co.uk/disha-salian-case-review/#medical-and-lab)
+- [The CBI investigation](https://truecrimeworld.co.uk/disha-salian-case-review/#chapter-4)
+- [Sources and corrections](https://truecrimeworld.co.uk/disha-salian-case-review/#sources)
+- [The people](https://truecrimeworld.co.uk/disha-salian-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/disha-salian-case-review/#case-map)
 
-## Cora, Dawson & Callan Clancy — The Lindsay Clancy trial: no final verdict
+## Cora, Dawson & Callan Clancy — Three children remembered, a jury deadlocked and a retrial challenged
 Canonical: https://truecrimeworld.co.uk/lindsay-clancy-case-review/
 Location and case year: Duxbury, Massachusetts, United States, 2023
-Published: 2026-12-20; page metadata updated: 2026-12-26
+Published: 2026-12-20; page metadata updated: 2026-12-28
 Legal/research status: Mistrial; appellate review pending; no final criminal verdict
-An independent account of the deaths of Cora, Dawson and Callan, witness and medical evidence, the Lindsay Clancy trial, mistrial and pending appeal.
+The first trial ended in a mistrial. Appellate review of a proposed retrial remains pending.
 Source-linked sections:
 - [Medical and witness evidence](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#what-the-evidence-showed-and-what-it-did-not)
 - [Court proceedings](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#a-jury-that-could-not-agree)
 - [Forensic and legal dossier](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#forensic-and-legal-dossier)
 - [Chain of custody](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#chain-of-custody-audit-questions-rather-than-conclusions)
 - [Source catalogue](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#source-catalogue-and-artefacts)
+- [The treatment record](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#clancy-what-family-saw)
+- [The competing testimony](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#clancy-the-competing-experts)
+- [The jury notes and legal rulings](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#clancy-jury-notes)
+- [Separate court proceedings](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#clancy-next-hearings)
+- [Sources and corrections](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#sources)
+- [The people](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#profiles)
+- [Public case locations](https://truecrimeworld.co.uk/lindsay-clancy-case-review/#case-map)
