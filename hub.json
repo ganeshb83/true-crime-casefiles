@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "generated_at": "2026-12-28T11:56:28.183837+00:00",
-  "visitors": 10,
-  "pageviews": 76,
+  "generated_at": "2026-12-28T22:46:15.987762+00:00",
+  "visitors": 11,
+  "pageviews": 81,
   "country_window_days": 30,
   "minimum_country_visitors": 5,
   "countries": [
     {
       "code": "AU",
-      "visitors": 7
+      "visitors": 8
     }
   ],
   "country_presence": [
@@ -20,7 +20,7 @@
     {
       "code": "AU",
       "city": "Sydney",
-      "visitors": 7
+      "visitors": 8
     }
   ],
   "ai_referrals": []
