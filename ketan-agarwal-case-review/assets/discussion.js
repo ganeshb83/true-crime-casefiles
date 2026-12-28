@@ -6,6 +6,11 @@
   const retry = section.querySelector('.tc-discussion-retry');
   const status = section.querySelector('.tc-discussion-status');
   if (!container || !retry || !status) return;
+  if (section.dataset.repo === 'ganeshb83/true-crime-casefiles') {
+    status.textContent = 'Embedded comments are currently unavailable. Use GitHub Discussions or submit a correction.';
+    return;
+  }
+
   const root = document.documentElement;
   if (window.self !== window.top || ['embed', 'present', 'tcFramed'].some(key => root.dataset[key] === 'true')) {
     section.hidden = true;
