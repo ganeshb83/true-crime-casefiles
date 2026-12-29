@@ -2,6 +2,218 @@
   "updated": "2026-12-29",
   "cases": [
     {
+      "id": "sidhu-moose-wala",
+      "name": "Sidhu Moose Wala",
+      "location": "Mansa district, India",
+      "country": "India",
+      "region": "Punjab",
+      "year": 2022,
+      "status": "Murder trial ongoing · Last reported hearing checked December 2026",
+      "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/",
+      "subtitle": "The engineering student whose voice crossed continents, the killing at Jawaharke and the evidence still being heard in Mansa.",
+      "description": "Sidhu Moose Wala’s life between Punjab and Canada, the fatal shooting near Jawaharke, and the evidence and bail decisions in the pending Mansa trial.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The student who came back to sing",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#the-student-who-came-back-to-sing"
+        },
+        {
+          "label": "Two injured companions and a hospital in Mansa",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#two-injured-companions-and-a-hospital-in-mansa"
+        },
+        {
+          "label": "The men at the centre of the police theory",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#the-men-at-the-centre-of-the-police-theory"
+        },
+        {
+          "label": "From an investigation file to evidence in court",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#from-an-investigation-file-to-evidence-in-court"
+        },
+        {
+          "label": "Three bail decisions and three different allegations",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#three-bail-decisions-and-three-different-allegations"
+        },
+        {
+          "label": "What Mansa is still waiting to hear",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#what-mansa-is-still-waiting-to-hear"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/sidhu-moose-wala-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "zubeen-garg",
+      "name": "Zubeen Garg",
+      "location": "Southern Islands, Singapore",
+      "country": "Singapore",
+      "region": "Southern Islands",
+      "year": 2025,
+      "status": "Singapore recorded accidental drowning. Assam’s trial of seven accused remains pending.",
+      "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/",
+      "subtitle": "A death in Singapore, a trial in Assam",
+      "description": "Zubeen Garg’s life in Assamese music, the accidental drowning finding in Singapore, and the separate criminal trial in Assam.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The friend Assam knew by voice",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#the-singer"
+        },
+        {
+          "label": "The people who faced the Assam court",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#people-in-the-proceedings"
+        },
+        {
+          "label": "The outing and the coroner's finding",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#singapore"
+        },
+        {
+          "label": "Assam takes the case to court",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#assam-charges"
+        },
+        {
+          "label": "What the courts decided in December",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#bail-and-business"
+        },
+        {
+          "label": "What Assam is still waiting to learn",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#what-remains"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/zubeen-garg-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "sushant-singh-rajput",
+      "name": "Sushant Singh Rajput",
+      "location": "Mumbai, India",
+      "country": "India",
+      "region": "Maharashtra",
+      "year": 2020,
+      "status": "In March 2025 the CBI submitted closure reports finding suicide and no evidence of abetment or foul play. A final court order accepting either report could not be verified as of 29 December 2026.",
+      "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/",
+      "subtitle": "The life he built and the investigation that followed his death",
+      "description": "Sushant Singh Rajput’s career, the competing complaints and the CBI reports into his death.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Sushant Singh Rajput, before the breaking news",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#sushant"
+        },
+        {
+          "label": "Rhea Chakraborty and the family that asked for an investigation",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#rhea-and-the-family"
+        },
+        {
+          "label": "Sunday in Bandra",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#june"
+        },
+        {
+          "label": "What the investigators had to test",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#tests-and-two-firs"
+        },
+        {
+          "label": "When the coverage became a court matter of its own",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#the-public-trial"
+        },
+        {
+          "label": "Two recommendations and the orders still to verify",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#closure"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/sushant-singh-rajput-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "jiah-khan",
+      "name": "Jiah Khan",
+      "location": "Mumbai, India",
+      "country": "India",
+      "region": "Maharashtra",
+      "year": 2013,
+      "status": "Sooraj Pancholi was acquitted of abetment of Jiah Khan’s suicide on 28 April 2023. No later order changing the result was verified as of 29 December 2026.",
+      "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/",
+      "subtitle": "A young actor’s career and the decade that ended in acquittal",
+      "description": "Jiah Khan’s career in Indian cinema, the investigation into her death and the trial that ended in Sooraj Pancholi’s acquittal.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Jiah Khan, an actor between London and Bombay",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#jiah"
+        },
+        {
+          "label": "Sooraj Pancholi and Rabia Khan",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#pancholi-and-rabia"
+        },
+        {
+          "label": "Juhu, the first week and an arrest",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#juhu-and-custody"
+        },
+        {
+          "label": "The CBI goes back through the record",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#investigation-and-trial"
+        },
+        {
+          "label": "What happened when the exhibits were tested",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#exhibits"
+        },
+        {
+          "label": "28 April 2023, the decision on the only charge",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#acquittal"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/jiah-khan-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "tate-labianca",
       "name": "Sharon Tate, Jay Sebring, Abigail Folger, Wojciech Frykowski, Steven Parent, Leno LaBianca and Rosemary LaBianca",
       "location": "Los Angeles, United States",
