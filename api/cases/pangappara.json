@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "pangappara",
+  "name": "The Pangappara case",
+  "location": "Thiruvananthapuram, India",
+  "year": 2026,
+  "status": "Bail refused, according to court reports",
+  "url": "https://truecrimeworld.co.uk/pangappara-case-review/",
+  "subtitle": "The phone call before the search",
+  "description": "A family’s search and the disputed digital evidence in the Pangappara investigation.",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "sections": [
+    {
+      "label": "The people",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#profiles"
+    },
+    {
+      "label": "When the family asked the police for help",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#missing"
+    },
+    {
+      "label": "What the evidence could actually place",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#evidence"
+    },
+    {
+      "label": "Two forums, two sets of bail decisions",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#court"
+    },
+    {
+      "label": "Places in the case",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#case-map"
+    },
+    {
+      "label": "Evidence dossier",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#evidence-summary"
+    },
+    {
+      "label": "Sources and corrections",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/#sources"
+    }
+  ]
+}

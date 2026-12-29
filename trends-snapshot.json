@@ -30,23 +30,6 @@
       "focus": "Obtain the inquiry report, charging documents and subsequent court orders."
     },
     {
-      "id": "abhiram",
-      "name": "Abhiram case",
-      "place": "Kerala, India",
-      "year": "2026",
-      "regions": [
-        "India",
-        "Worldwide"
-      ],
-      "signals": [
-        "abhiram murder case — Breakout"
-      ],
-      "top": {},
-      "summary": "News coverage describes the investigation into a teenager’s death in Kerala. The research will exercise particular care with juvenile privacy and untested allegations.",
-      "source": "https://www.indiatoday.in/india/kerala/story/thiruvananthapuram-teen-sreekaryam-murder-instagram-lure-relationship-dispute-3031683-2026-11-03",
-      "focus": "Review any lawfully public procedural records, with juvenile privacy and victim-centred reporting as priorities."
-    },
-    {
       "id": "saurabh-rajput",
       "name": "Saurabh Rajput case",
       "place": "Meerut, India",
@@ -146,6 +129,22 @@
       "source": "https://www.freepressjournal.in/mumbai/mumbai-local-train-murder-case-accused-claims-unknown-attacker-killed-mayank-lohar-seeks-bail-victims-father-opposes-plea",
       "focus": "Locate the chargesheet, court orders and the documented provenance of witness and video evidence.",
       "url": "https://truecrimeworld.co.uk/mayank-lohar-case-review/"
+    },
+    {
+      "id": "pangappara",
+      "name": "The Pangappara case",
+      "place": "Thiruvananthapuram, India",
+      "year": "2026",
+      "regions": [
+        "India",
+        "Worldwide"
+      ],
+      "signals": [
+        "Breakout"
+      ],
+      "top": {},
+      "summary": "A family’s search and the disputed digital evidence in the Pangappara investigation.",
+      "url": "https://truecrimeworld.co.uk/pangappara-case-review/"
     }
   ]
 }

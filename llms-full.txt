@@ -7,6 +7,36 @@ Updated: 2026-12-29
 Editorial standards: https://truecrimeworld.co.uk/editorial-standards/
 Corrections: https://truecrimeworld.co.uk/corrections/
 
+## The Pangappara case — The phone call before the search
+Canonical: https://truecrimeworld.co.uk/pangappara-case-review/
+Location and case year: Thiruvananthapuram, India, 2026
+Published: 2026-12-29; page metadata updated: 2026-12-29
+Legal/research status: Bail refused, according to court reports
+A family’s search and the disputed digital evidence in the Pangappara investigation.
+Source-linked sections:
+- [The people](https://truecrimeworld.co.uk/pangappara-case-review/#profiles)
+- [When the family asked the police for help](https://truecrimeworld.co.uk/pangappara-case-review/#missing)
+- [What the evidence could actually place](https://truecrimeworld.co.uk/pangappara-case-review/#evidence)
+- [Two forums, two sets of bail decisions](https://truecrimeworld.co.uk/pangappara-case-review/#court)
+- [Places in the case](https://truecrimeworld.co.uk/pangappara-case-review/#case-map)
+- [Evidence dossier](https://truecrimeworld.co.uk/pangappara-case-review/#evidence-summary)
+- [Sources and corrections](https://truecrimeworld.co.uk/pangappara-case-review/#sources)
+
+## Seethammal — The parcel that no one claimed
+Canonical: https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/
+Location and case year: Madras and Karunguzhi, India, 1934
+Published: 2026-12-29; page metadata updated: 2026-12-29
+Legal/research status: Conviction upheld in 1934
+Seethammal’s life, the railway evidence, and the two Madras High Court decisions that followed the jury verdict.
+Source-linked sections:
+- [The people](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#profiles)
+- [The sixth consignment](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#railway)
+- [The dispute over the mattress transaction](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#investigation)
+- [Two answers on discovery, one on the conviction](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#second-ruling)
+- [Places in the case](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#case-map)
+- [Evidence dossier](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#evidence-summary)
+- [Sources and corrections](https://truecrimeworld.co.uk/karunguzhi-parcel-case-review/#sources)
+
 ## A seven-year-old girl and S. Sarala — A missing child. A second death. Two acquittals.
 Canonical: https://truecrimeworld.co.uk/dashwant-case-review/
 Location and case year: Chennai, India, 2017
