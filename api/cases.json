@@ -4,6 +4,108 @@
   "publication": "https://truecrimeworld.co.uk/",
   "cases": [
     {
+      "id": "bharat-bhushan-tiwari",
+      "name": "Bharat Bhushan Tiwari",
+      "location": "Bhojpur, India",
+      "country": "India",
+      "region": "Bihar",
+      "year": 2026,
+      "status": "STF constable named in reported charge filing. Judicial inquiry open.",
+      "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/",
+      "subtitle": "The encounter at Bilauti",
+      "description": "Bharat Bhushan Tiwari’s work with displaced families, the disputed Bilauti police firing, and the separate criminal and judicial inquiries.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Bharat Bhushan Tiwari and the families he kept visiting",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#profiles"
+        },
+        {
+          "label": "One family at the station, another account at the settlement",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#settlement"
+        },
+        {
+          "label": "What the recording leaves unresolved",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#shooting"
+        },
+        {
+          "label": "The route to the hospital",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#hospital"
+        },
+        {
+          "label": "An FIR, a Cabinet notification and two court routes",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#court-and-inquiry"
+        },
+        {
+          "label": "The police filing and the commission moved on different clocks",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#december"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "saurabh-rajput",
+      "name": "Saurabh Rajput",
+      "location": "Meerut, India",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "year": 2025,
+      "status": "Two trial convictions. Appeals and sentence confirmation pending.",
+      "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/",
+      "subtitle": "The last visit and the case built around it",
+      "description": "Saurabh Rajput’s life in Meerut and abroad, the evidence heard at trial, and the pending High Court appeals and confirmation proceedings.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Saurabh Rajput, coming home to Meerut",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#profiles"
+        },
+        {
+          "label": "The last visit the court could place",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#last-evening"
+        },
+        {
+          "label": "A friend called his phone",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#contact-and-discovery"
+        },
+        {
+          "label": "The court rejected some links and accepted others",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#court-evidence"
+        },
+        {
+          "label": "The verdict was followed by a separate sentencing decision",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#appeal"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "pangappara",
       "name": "The Pangappara case",
       "location": "Thiruvananthapuram, India",

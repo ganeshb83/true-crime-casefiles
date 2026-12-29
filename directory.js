@@ -26,6 +26,7 @@
   const centers = {
     india: [79, 22],
     "united-states": [-98, 39],
+    "india/bihar": [85.3, 25.6],
     "india/kerala": [76.3, 10.5],
     "india/maharashtra": [75.3, 19.4],
     "india/tamil-nadu": [78.5, 11.1],

@@ -12,11 +12,10 @@
     "Worldwide": "https://trends.google.com/trends/explore?date=2026-06-19%202026-12-19&q=murder%20case"
   },
   "method": "Related queries, Rising and Top. Deduplicated case names and corroborated identities with secondary news sources. Excluded ambiguous generic queries and fictional titles. Breakout means growth exceeding 5000%; Top scores are normalized within each geography and not comparable across them. Worldwide includes India. This is not an exhaustive ranking of true crime cases. The cases list contains unpublished candidates only; published_cases preserves historical signals for promoted cases.",
-  "cases": [
+  "cases": [],
+  "published_cases": [
     {
       "id": "bharat-bhushan-tiwari",
-      "name": "Bharat Bhushan Tiwari death inquiry",
-      "place": "Bihar, India",
       "year": "2026",
       "regions": [
         "India"
@@ -25,14 +24,13 @@
         "bharat tiwari murder case — Breakout"
       ],
       "top": {},
-      "summary": "A death following a police encounter in Bihar prompted legal proceedings and an inquiry. The legal classification and accountability questions require documentary verification.",
-      "source": "https://indianexpress.com/article/legal-news/bihar-bharat-bhushan-tiwari-encounter-supreme-court-pil-patna-high-court-10764360/",
-      "focus": "Obtain the inquiry report, charging documents and subsequent court orders."
+      "name": "Bharat Bhushan Tiwari",
+      "place": "Bhojpur, India",
+      "summary": "Bharat Bhushan Tiwari’s work with displaced families, the disputed Bilauti police firing, and the separate criminal and judicial inquiries.",
+      "url": "https://truecrimeworld.co.uk/bharat-bhushan-tiwari-case-review/"
     },
     {
       "id": "saurabh-rajput",
-      "name": "Saurabh Rajput case",
-      "place": "Meerut, India",
       "year": "2025",
       "regions": [
         "India"
@@ -43,12 +41,11 @@
       "top": {
         "India": "drum murder case · 19 (related phrase; attribution is not unique)"
       },
-      "summary": "A Meerut murder trial resulted in reported convictions in 2026, followed by reported appeals. The research will examine the trial record and current appellate status.",
-      "source": "https://www.moneycontrol.com/city/meerut-blue-drum-murder-allahabad-hc-to-hear-muskan-sahil-s-death-sentence-appeal-on-nov-30-article-14061452.html",
-      "focus": "Retrieve the trial judgment, exhibit list and latest appellate orders."
-    }
-  ],
-  "published_cases": [
+      "name": "Saurabh Rajput",
+      "place": "Meerut, India",
+      "summary": "Saurabh Rajput’s life in Meerut and abroad, the evidence heard at trial, and the pending High Court appeals and confirmation proceedings.",
+      "url": "https://truecrimeworld.co.uk/saurabh-rajput-case-review/"
+    },
     {
       "id": "ketan-agarwal",
       "name": "Ketan Agarwal case",
