@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "lockerbie",
+  "name": "Remembering the 270 people lost at Lockerbie",
+  "location": "Lockerbie, Scotland",
+  "country": "United Kingdom",
+  "region": "Scotland",
+  "year": 1988,
+  "status": "Scottish conviction and acquittal stand. Separate U.S. case pending.",
+  "url": "https://truecrimeworld.co.uk/lockerbie-case-review/",
+  "subtitle": "The families waiting for a hearing in Washington",
+  "description": "The people lost in Pan Am Flight 103, the Scottish trial and appeals, and the separate pending trial in Washington.",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "status_as_of": "2026-12-29",
+  "sections": [
+    {
+      "label": "The people on their way home, and the town below",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#the-people"
+    },
+    {
+      "label": "Three men, three legal positions",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#the-three-men"
+    },
+    {
+      "label": "The search in southwest Scotland",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#the-night-and-search"
+    },
+    {
+      "label": "One Scottish trial, two different verdicts",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#camp-zeist"
+    },
+    {
+      "label": "What the appeals asked judges to decide",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#the-appeals"
+    },
+    {
+      "label": "Washington and a disputed statement",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#the-us-case"
+    },
+    {
+      "label": "Places in the case",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#case-map"
+    },
+    {
+      "label": "Evidence dossier",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#evidence-summary"
+    },
+    {
+      "label": "Sources and corrections",
+      "url": "https://truecrimeworld.co.uk/lockerbie-case-review/#sources"
+    }
+  ]
+}

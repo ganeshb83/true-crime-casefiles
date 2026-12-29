@@ -24,6 +24,11 @@
 
   // Map markers represent regions, never incidents or addresses.
   const centers = {
+    argentina: [-64.0, -35.5],
+    "argentina/buenos-aires-province": [-60.1, -36.6],
+    "united-kingdom": [-2.4, 54.0],
+    "united-kingdom/scotland": [-4.0, 56.7],
+    "united-states/new-york": [-75.1, 43.0],
     india: [79, 22],
     "united-states": [-98, 39],
     "india/bihar": [85.3, 25.6],

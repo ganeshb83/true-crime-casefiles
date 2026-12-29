@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "brian-thompson",
+  "name": "Brian Thompson",
+  "location": "Manhattan, United States",
+  "country": "United States",
+  "region": "New York",
+  "year": 2024,
+  "status": "Federal sentence imposed. Separate New York murder case pending.",
+  "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/",
+  "subtitle": "The meeting that stopped",
+  "description": "Brian Thompson’s life, the New York investigation, Luigi Mangione’s federal sentence and the separate state prosecution.",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "status_as_of": "2026-12-29",
+  "sections": [
+    {
+      "label": "Brian Thompson, the son who remembered Christmas",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#profiles"
+    },
+    {
+      "label": "The meeting stopped",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#manhattan"
+    },
+    {
+      "label": "A picture generated a tip. The arrest generated a second record.",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#investigation"
+    },
+    {
+      "label": "Seventeen witnesses and two rulings on the bag",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#evidence"
+    },
+    {
+      "label": "The admission and the motion that followed it",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#plea"
+    },
+    {
+      "label": "What the family wanted the judge to hear",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#sentencing"
+    },
+    {
+      "label": "Places in the case",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#case-map"
+    },
+    {
+      "label": "Evidence dossier",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#evidence-summary"
+    },
+    {
+      "label": "Sources and corrections",
+      "url": "https://truecrimeworld.co.uk/brian-thompson-case-review/#sources"
+    }
+  ]
+}
