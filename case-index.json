@@ -2,6 +2,63 @@
   "updated": "2026-12-29",
   "cases": [
     {
+      "id": "john-wayne-gacy",
+      "name": "Robert Piest and the victims of John Wayne Gacy",
+      "location": "Cook County, Illinois, United States",
+      "country": "United States",
+      "region": "Illinois",
+      "year": 1978,
+      "status": "Gacy was convicted of 33 murders in 1980 and executed in 1994. Cook County lists five victims as still unidentified.",
+      "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/",
+      "subtitle": "How a missing teenager led police to a series, and how families recovered names decades later",
+      "description": "Robert Piest’s disappearance, the investigation and trial of John Wayne Gacy, and the work to identify the victims.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The mother who went to pick him up",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#the-pharmacy"
+        },
+        {
+          "label": "The young men with people looking for them",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#the-lives"
+        },
+        {
+          "label": "The contractor the police needed to find",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#the-contractor"
+        },
+        {
+          "label": "A receipt, a ring and two warrants",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#the-warrants"
+        },
+        {
+          "label": "What the medical examiner could establish",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#recovery-and-medical-findings"
+        },
+        {
+          "label": "How the jury and the appeal court treated the evidence",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#the-trial"
+        },
+        {
+          "label": "Returning a name to the families",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#identification-work"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/john-wayne-gacy-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "ranganath",
       "name": "Ranganath",
       "location": "Hyderabad, India",

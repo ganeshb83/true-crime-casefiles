@@ -33,6 +33,7 @@
     "united-states/california": [-119.6, 36.6],
     "united-states/florida": [-81.5, 27.7],
     "united-states/nevada": [-116.8, 39.5],
+    "united-states/illinois": [-89.0, 40.1],
     "united-states/new-york": [-75.1, 43.0],
     india: [79, 22],
     singapore: [103.82, 1.35],

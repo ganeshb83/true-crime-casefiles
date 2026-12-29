@@ -17,7 +17,7 @@
     mapping: section.dataset.mapping || 'pathname', strict: section.dataset.strict,
     ...(section.dataset.term ? { term: section.dataset.term } : {}),
     'reactions-enabled': '1', 'emit-metadata': '0', 'input-position': 'top',
-    theme: 'dark', lang: 'en', loading: 'eager'
+    theme: 'light', lang: 'en', loading: 'eager'
   };
   function load() {
     if (container.querySelector('iframe, script')) return;
