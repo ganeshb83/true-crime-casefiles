@@ -4,6 +4,67 @@
   "publication": "https://truecrimeworld.co.uk/",
   "cases": [
     {
+      "id": "ted-bundy",
+      "name": "The women and girls in the Ted Bundy cases",
+      "location": "Washington, United States",
+      "country": "United States",
+      "region": "Washington",
+      "year": 1974,
+      "status": "Three Florida murder convictions and a Utah kidnapping conviction. Colorado’s charge was never tried. Utah authorities separately attributed two additional killings to Bundy in 2026.",
+      "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/",
+      "subtitle": "Three Florida murder verdicts and the families who kept asking for answers across four states",
+      "description": "The women and girls in the Bundy cases, the verdicts in Florida, and two separate Utah findings announced in 2026.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Kathy Kleiner Rubin remembers the rain",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#chi-omega-survivors"
+        },
+        {
+          "label": "Two families call for answers in Washington",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#lake-sammamish"
+        },
+        {
+          "label": "Theodore Robert Bundy",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#the-accused"
+        },
+        {
+          "label": "Carol DaRonch gives an account under oath",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#carol-daronch"
+        },
+        {
+          "label": "Two Utah families receive answers in 2026",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#utah-closures"
+        },
+        {
+          "label": "Caryn Campbell&#x27;s case reaches a Colorado court",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#caryn-campbell"
+        },
+        {
+          "label": "In Tallahassee, two verdicts for murder",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#tallahassee-trial"
+        },
+        {
+          "label": "Kimberly Leach and a second Florida trial",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#kimberly-leach"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/ted-bundy-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "aileen-wuornos",
       "name": "Richard Mallory and the victims in the Aileen Wuornos case",
       "location": "Central and North Florida, United States",
