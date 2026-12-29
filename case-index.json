@@ -2,6 +2,59 @@
   "updated": "2026-12-29",
   "cases": [
     {
+      "id": "aileen-wuornos",
+      "name": "Richard Mallory and the victims in the Aileen Wuornos case",
+      "location": "Central and North Florida, United States",
+      "country": "United States",
+      "region": "Florida",
+      "year": 1990,
+      "status": "Six murder convictions. Florida executed Aileen Wuornos in 2002. Peter Siems’s disappearance did not result in a murder conviction.",
+      "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/",
+      "subtitle": "Six murder convictions, separate court records and Peter Siems’s unresolved disappearance",
+      "description": "The lives of the men in the investigation, the case that went to a jury, the five other convictions and the unresolved disappearance of Peter Siems.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The delivery driver who did not come back",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#the-delivery-route"
+        },
+        {
+          "label": "The lives behind the separate files",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#the-people"
+        },
+        {
+          "label": "Aileen Wuornos and the accounts she gave",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#aileen-wuornos"
+        },
+        {
+          "label": "How investigators connected files across counties",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#how-files-connected"
+        },
+        {
+          "label": "What the Mallory jury was asked to decide",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#mallory-trial"
+        },
+        {
+          "label": "Five other convictions and the end of the appeals",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#pleas-and-appeals"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/aileen-wuornos-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "john-wayne-gacy",
       "name": "Robert Piest and the victims of John Wayne Gacy",
       "location": "Cook County, Illinois, United States",
