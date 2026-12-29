@@ -2,6 +2,104 @@
   "updated": "2026-12-29",
   "cases": [
     {
+      "id": "ranganath",
+      "name": "Ranganath",
+      "location": "Hyderabad, India",
+      "country": "India",
+      "region": "Telangana",
+      "year": 2015,
+      "status": "Unnatural-death inquiry · Police initially suspected suicide",
+      "url": "https://truecrimeworld.co.uk/ranganath-case-review/",
+      "subtitle": "The railway worker who built a life in Telugu film and poetry, the organisers who came to invite him one Saturday, and the public record that followed his death.",
+      "description": "Ranganath’s Telugu film, television and writing career and the contemporary record after his death in Hyderabad.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The railway worker who learnt how much a scene needed",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#ranganath"
+        },
+        {
+          "label": "The work that made his name",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#the-navata-films"
+        },
+        {
+          "label": "At home, on television and on the page",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#writing-and-care"
+        },
+        {
+          "label": "The organisers who came to invite him to an event",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#gandhi-nagar"
+        },
+        {
+          "label": "Putting the record alongside the career",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#the-later-record"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/ranganath-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "sameer-sharma",
+      "name": "Sameer Sharma",
+      "location": "Mumbai, India",
+      "country": "India",
+      "region": "Maharashtra",
+      "year": 2020,
+      "status": "Unnatural-death inquiry · Police initially suspected suicide",
+      "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/",
+      "subtitle": "The actor who went from Bengaluru theatre to a generation of Hindi serials, the people who expected to see him again, and the inquiry opened after a call in Malad.",
+      "description": "Sameer Sharma’s work in Hindi television and the limited public record of the Malad police inquiry into his death.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Two friends trying to play a quarrel",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#sameer-sharma"
+        },
+        {
+          "label": "The villain who wanted to switch sides",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#playing-the-turn"
+        },
+        {
+          "label": "What colleagues heard between takes",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#off-camera"
+        },
+        {
+          "label": "The call in Malad West",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#malad-west"
+        },
+        {
+          "label": "Where the public record ends",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#last-public-record"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/sameer-sharma-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "kushal-punjabi",
       "name": "Kushal Punjabi",
       "location": "Mumbai, India",
