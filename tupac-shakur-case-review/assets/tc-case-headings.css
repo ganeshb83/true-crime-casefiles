@@ -1,0 +1,11 @@
+/* Shared victim-led title hierarchy — case cards and case heroes */
+.tc-case-name{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em;line-height:1.12;overflow-wrap:break-word;text-wrap:balance}
+.tc-case-narrative{font-family:Georgia,serif;font-weight:400;color:var(--tc-gold,#dfb27a);letter-spacing:-.012em;line-height:1.32;text-wrap:balance}
+.case-card .card-title-block{margin:0 0 17px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.case-card .card-title-block .tc-case-name{font:400 clamp(1.85rem,2.75vw,2.65rem)/1.12 Georgia,serif;letter-spacing:-.035em;margin:0;color:var(--tc-ink,#f4eee3)}
+.case-card .card-title-block .tc-case-narrative{font:400 clamp(1.12rem,1.65vw,1.36rem)/1.32 Georgia,serif;margin:0;color:var(--tc-gold,#dfb27a)}
+.tc-case-heading .tc-case-name{font:400 clamp(2.25rem,4vw,3.6rem)/1.12 Georgia,serif!important;letter-spacing:-.035em!important;white-space:normal!important;max-width:none!important;margin:.18em 0 .22em!important;color:var(--tc-ink,#f4eee3)}
+.tc-case-heading .tc-case-narrative{font:400 clamp(1.3rem,2.2vw,1.85rem)/1.32 Georgia,serif!important;color:var(--tc-gold,#dfb27a)!important;margin:0 0 14px!important}
+.tc-case-heading .tc-case-deck{font:400 clamp(1rem,1.3vw,1.12rem)/1.65 var(--tc-font,system-ui,sans-serif)!important;color:var(--tc-muted,#c7c4be);max-width:66ch;margin:0 0 16px!important}
+@media(min-width:801px){.case-card .card-title-block{min-height:7.8rem}}
+@media(max-width:800px){.case-card .card-title-block{min-height:0}}
