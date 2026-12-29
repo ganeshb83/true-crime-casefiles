@@ -573,9 +573,33 @@
       "pinpoint": "Reports of the NCW statement directing a fair, impartial and time-bound investigation, scientific review of digital and forensic evidence, and an Action Taken Report from the Tamil Nadu DGP within seven days.",
       "reported_summary": "The NCW said it had taken suo motu cognisance of the reported killing and asked the Tamil Nadu DGP for an ATR within seven days.",
       "limitations": "The public statement was based on media reports; no direct NCW release or ATR was located. The direction is oversight, not a judicial finding or independent fact-finding report."
+    },
+    {
+      "id": "nie-custody-reconstruction-2026-12-29",
+      "outlet": "The New Indian Express",
+      "title": "Reported scene reconstruction during three-day police custody",
+      "published": "2026-12-29T02:17:00+05:30",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/29/coimbatore-techie-murder-sanjay-sent-to-3-day-police-custody",
+      "language": "en",
+      "access_status": "available",
+      "verification_status": "reported",
+      "accessed_at": "2026-12-29",
+      "pinpoint": "Reports police use of the three-day custody for further questioning and a reported scene reconstruction, examination of possible prior visits and further recovery lines, and no direct link to another person found so far.",
+      "reported_summary": "The report attributes these investigative lines to police sources; it does not publish the signed custody order, reconstruction record or a new forensic result.",
+      "limitations": "These are reported investigative lines, not verified findings or judicial determinations. The signed order, reconstruction record, source records and any new forensic result were unavailable. Graphic procedural detail is excluded from the public feature."
     }
   ],
   "record_searches": [
+    {
+      "date": "2026-12-29",
+      "scope": "Police-custody reconstruction and further investigative claims",
+      "queries": [
+        "Coimbatore Swati Sanjay murder December 29 2026 police custody court reconstruction",
+        "R Sanjay Swati Coimbatore case 29 December 2026",
+        "சுவாதி சஞ்சய் கோவை கொலை டிசம்பர் 29 2026 காவல் விசாரணை"
+      ],
+      "result": "Located a same-day New Indian Express report of a reported scene reconstruction, possible prior visits and further recovery lines during the three-day custody. No signed custody order, reconstruction record, new forensic result or official police release was publicly accessible; wire and duplicate copies were not treated as independent corroboration."
+    },
     {
       "date": "2026-12-26",
       "scope": "Police statement and FIR",
