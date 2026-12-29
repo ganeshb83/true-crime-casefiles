@@ -2,6 +2,104 @@
   "updated": "2026-12-29",
   "cases": [
     {
+      "id": "gauri-lankesh",
+      "name": "Gauri Lankesh",
+      "location": "Bengaluru, India",
+      "country": "India",
+      "region": "Karnataka",
+      "year": 2017,
+      "status": "The murder trial is pending. After a December 2026 bail-condition order, the next hearings were listed for 11–14 January 2027.",
+      "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/",
+      "subtitle": "The editor, the investigation and the trial before its eighth judge",
+      "description": "Gauri Lankesh’s life and work, the Bengaluru investigation and the criminal trial that continued through December 2026.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The issue that did not go to press",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#the-missing-issue"
+        },
+        {
+          "label": "What Kavitha could report",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#the-complaint"
+        },
+        {
+          "label": "The people identified in the developing investigation",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#the-accused"
+        },
+        {
+          "label": "What the laboratory could compare",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#what-the-laboratory-tested"
+        },
+        {
+          "label": "Separate orders while the trial continued",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#the-courts"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/gauri-lankesh-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "kunal-singh",
+      "name": "Kunal Singh",
+      "location": "Mumbai, India",
+      "country": "India",
+      "region": "Maharashtra",
+      "year": 2008,
+      "status": "Lovina Bhatia discharged · Bombay High Court, 12 August 2011",
+      "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/",
+      "subtitle": "Kathir found the actor outside a Bengaluru cybercafé. Years later, the death of the Kadhalar Dhinam lead went from a local inquiry to the CBI and back to court.",
+      "description": "Kunal Singh’s career in Tamil cinema, his father’s challenge to the investigation and the 2011 Bombay High Court discharge decision.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "A lead role outside a Bengaluru cybercafé",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#kunal"
+        },
+        {
+          "label": "The work of getting a film made",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#yogi"
+        },
+        {
+          "label": "The death in Oshiwara and the first police file",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#oshiwara"
+        },
+        {
+          "label": "Why the court brought in another agency",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#transfer"
+        },
+        {
+          "label": "The CBI charge and the decision that followed",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#the-discharge"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/kunal-singh-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "jessica-lal",
       "name": "Jessica Lal",
       "location": "Mehrauli, Delhi, India",
