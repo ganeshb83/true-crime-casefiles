@@ -587,9 +587,33 @@
       "pinpoint": "Reports police use of the three-day custody for further questioning and a reported scene reconstruction, examination of possible prior visits and further recovery lines, and no direct link to another person found so far.",
       "reported_summary": "The report attributes these investigative lines to police sources; it does not publish the signed custody order, reconstruction record or a new forensic result.",
       "limitations": "These are reported investigative lines, not verified findings or judicial determinations. The signed order, reconstruction record, source records and any new forensic result were unavailable. Graphic procedural detail is excluded from the public feature."
+    },
+    {
+      "id": "parent-transfer-2026-12-29",
+      "outlet": "India Today and DT Next",
+      "title": "Reported transfer of the accused’s police-personnel parents",
+      "published": "2026-12-29",
+      "url": "https://www.indiatoday.in/cities/coimbatore/story/cop-parents-of-coimbatore-techie-murder-accused-transferred-3070572-2026-12-29",
+      "secondary_url": "https://www.dtnext.in/news/tamilnadu/coimbatore-techie-murder-accuseds-police-officer-parents-transferred-to-salem",
+      "language": "en",
+      "access_status": "available",
+      "verification_status": "reported",
+      "accessed_at": "2026-12-29",
+      "pinpoint": "Reports that both parents of the accused, serving as police personnel, were transferred to the Salem range amid concerns about public confidence in the investigation.",
+      "reported_summary": "The transfer is reported as an administrative measure; it does not establish involvement, influence or any other fact about the case.",
+      "limitations": "No transfer order or direct official police notice was located. India Today and DT Next are independent newsroom reports, not the underlying personnel record."
     }
   ],
   "record_searches": [
+    {
+      "date": "2026-12-29",
+      "scope": "Reported transfer of accused’s police-personnel parents",
+      "queries": [
+        "Coimbatore Swati Sanjay parents transferred Salem range December 29 2026",
+        "கோவை சுவாதி சஞ்சய் பெற்றோர் சேலம் சரகம் மாற்றம் டிசம்பர் 29 2026"
+      ],
+      "result": "India Today and DT Next reported that both parents of the accused, serving as police personnel, were transferred to the Salem range amid public-confidence concerns. No transfer order or direct official police notice was publicly accessible; the transfer is recorded as reported administrative action, not evidence of involvement or influence."
+    },
     {
       "date": "2026-12-29",
       "scope": "Police-custody reconstruction and further investigative claims",
