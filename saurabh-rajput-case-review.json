@@ -1,12 +1,14 @@
 {
   "status": "ready",
-  "generated_at": "2026-12-29T01:34:29.756936+00:00",
-  "visitors": 0,
-  "pageviews": 0,
+  "generated_at": "2026-12-29T01:55:58.049773+00:00",
+  "visitors": 1,
+  "pageviews": 1,
   "country_window_days": 30,
   "minimum_country_visitors": 5,
   "countries": [],
-  "country_presence": [],
+  "country_presence": [
+    "AU"
+  ],
   "city_window_days": 30,
   "minimum_city_visitors": 5,
   "cities": [],
