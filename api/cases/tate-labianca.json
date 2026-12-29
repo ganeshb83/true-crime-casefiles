@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "tate-labianca",
+  "name": "Sharon Tate, Jay Sebring, Abigail Folger, Wojciech Frykowski, Steven Parent, Leno LaBianca and Rosemary LaBianca",
+  "location": "Los Angeles, United States",
+  "country": "United States",
+  "region": "California",
+  "year": 1969,
+  "status": "Convictions followed trials and appeals. Krenwinkel’s October 2026 parole recommendation remains preliminary.",
+  "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/",
+  "subtitle": "The seven lives in the Tate–LaBianca case",
+  "description": "The seven people killed in the Tate–LaBianca cases, two investigations, the California trials and the later parole decisions.",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "status_as_of": "2026-12-29",
+  "sections": [
+    {
+      "label": "Before the photographs became evidence",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-people"
+    },
+    {
+      "label": "The people the state charged",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-defendants"
+    },
+    {
+      "label": "Two households and two discoveries",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-discoveries"
+    },
+    {
+      "label": "How the witness and the exhibits met",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-case"
+    },
+    {
+      "label": "Verdicts, a retrial and separate parole outcomes",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#judgment-and-parole"
+    },
+    {
+      "label": "Places in the case",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#case-map"
+    },
+    {
+      "label": "Evidence dossier",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#evidence-summary"
+    },
+    {
+      "label": "Sources and corrections",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#sources"
+    }
+  ]
+}

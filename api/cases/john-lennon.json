@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "john-lennon",
+  "name": "John Lennon",
+  "location": "Manhattan, United States",
+  "country": "United States",
+  "region": "New York",
+  "year": 1980,
+  "status": "Mark David Chapman is serving twenty years to life. Parole denied in August 2025.",
+  "url": "https://truecrimeworld.co.uk/john-lennon-case-review/",
+  "subtitle": "The work that was still in progress",
+  "description": "John Lennon and Yoko Ono’s work, the investigation, Mark David Chapman’s guilty plea and decades of parole proceedings.",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "status_as_of": "2026-12-29",
+  "sections": [
+    {
+      "label": "A recording about being forty",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#john-and-yoko"
+    },
+    {
+      "label": "Mark David Chapman, as remembered before the charge",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#mark-david-chapman"
+    },
+    {
+      "label": "December 8 in Manhattan",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#december-8"
+    },
+    {
+      "label": "A second-degree murder plea, with no contested trial",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#plea-and-sentence"
+    },
+    {
+      "label": "What twenty years to life meant",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#parole-and-memory"
+    },
+    {
+      "label": "Places in the case",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#case-map"
+    },
+    {
+      "label": "Evidence dossier",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#evidence-summary"
+    },
+    {
+      "label": "Sources and corrections",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#sources"
+    }
+  ]
+}

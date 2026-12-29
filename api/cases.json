@@ -4,6 +4,247 @@
   "publication": "https://truecrimeworld.co.uk/",
   "cases": [
     {
+      "id": "tate-labianca",
+      "name": "Sharon Tate, Jay Sebring, Abigail Folger, Wojciech Frykowski, Steven Parent, Leno LaBianca and Rosemary LaBianca",
+      "location": "Los Angeles, United States",
+      "country": "United States",
+      "region": "California",
+      "year": 1969,
+      "status": "Convictions followed trials and appeals. Krenwinkel’s October 2026 parole recommendation remains preliminary.",
+      "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/",
+      "subtitle": "The seven lives in the Tate–LaBianca case",
+      "description": "The seven people killed in the Tate–LaBianca cases, two investigations, the California trials and the later parole decisions.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Before the photographs became evidence",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-people"
+        },
+        {
+          "label": "The people the state charged",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-defendants"
+        },
+        {
+          "label": "Two households and two discoveries",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-discoveries"
+        },
+        {
+          "label": "How the witness and the exhibits met",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#the-case"
+        },
+        {
+          "label": "Verdicts, a retrial and separate parole outcomes",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#judgment-and-parole"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/tate-labianca-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "john-lennon",
+      "name": "John Lennon",
+      "location": "Manhattan, United States",
+      "country": "United States",
+      "region": "New York",
+      "year": 1980,
+      "status": "Mark David Chapman is serving twenty years to life. Parole denied in August 2025.",
+      "url": "https://truecrimeworld.co.uk/john-lennon-case-review/",
+      "subtitle": "The work that was still in progress",
+      "description": "John Lennon and Yoko Ono’s work, the investigation, Mark David Chapman’s guilty plea and decades of parole proceedings.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "A recording about being forty",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#john-and-yoko"
+        },
+        {
+          "label": "Mark David Chapman, as remembered before the charge",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#mark-david-chapman"
+        },
+        {
+          "label": "December 8 in Manhattan",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#december-8"
+        },
+        {
+          "label": "A second-degree murder plea, with no contested trial",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#plea-and-sentence"
+        },
+        {
+          "label": "What twenty years to life meant",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#parole-and-memory"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/john-lennon-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "rob-and-michele-reiner",
+      "name": "Rob Reiner and Michele Singer Reiner",
+      "location": "Los Angeles, United States",
+      "country": "United States",
+      "region": "California",
+      "year": 2025,
+      "status": "Nick Reiner has pleaded not guilty. Grand-jury records hearing scheduled.",
+      "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/",
+      "subtitle": "The work they left behind",
+      "description": "Rob Reiner and Michele Singer Reiner’s creative and civic lives, the investigation into their deaths and the pending criminal case.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "The work the Reiners left behind",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#profiles"
+        },
+        {
+          "label": "An afternoon call and an arrest that evening",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#discovery"
+        },
+        {
+          "label": "Two pleas and two routes toward a trial",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#case-record"
+        },
+        {
+          "label": "What the court has been asked to make public",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#disputes"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/rob-and-michele-reiner-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "jahseh-onfroy-xxxtentacion",
+      "name": "Jahseh Onfroy",
+      "location": "Deerfield Beach, United States",
+      "country": "United States",
+      "region": "Florida",
+      "year": 2018,
+      "status": "Three murder convictions affirmed. A fourth defendant entered a separate guilty plea.",
+      "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/",
+      "subtitle": "The records that reached a Broward jury",
+      "description": "Jahseh Onfroy’s life as XXXTentacion, the evidence heard by a Broward jury and the three separate appeal decisions.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Jahseh Onfroy and the work he was learning to control",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#profiles"
+        },
+        {
+          "label": "A family friend could put himself in the last visit",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#last-visit"
+        },
+        {
+          "label": "The identification did not come from a single face",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#investigation"
+        },
+        {
+          "label": "The jury heard the participant and asked for the records again",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#trial"
+        },
+        {
+          "label": "Three affirmances, with written reasons in one",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#appeals"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/jahseh-onfroy-xxxtentacion-case-review/#sources"
+        }
+      ]
+    },
+    {
+      "id": "tupac-shakur",
+      "name": "Tupac Shakur",
+      "location": "Las Vegas, United States",
+      "country": "United States",
+      "region": "Nevada",
+      "year": 1996,
+      "status": "Duane Davis was sentenced to 40 years to life. His appeal is pending.",
+      "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/",
+      "subtitle": "The conviction that came thirty years later",
+      "description": "Tupac Shakur’s career and family, the Nevada investigation and 2026 trial, and Duane Davis’s pending appeal.",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "status_as_of": "2026-12-29",
+      "sections": [
+        {
+          "label": "Tupac Shakur learned to perform before he learned to sell records",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#profiles"
+        },
+        {
+          "label": "Six days at University Medical Center",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#las-vegas"
+        },
+        {
+          "label": "What Davis was promised, and what he later made public",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#investigation"
+        },
+        {
+          "label": "A jury had to decide whether he was telling the truth",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#trial"
+        },
+        {
+          "label": "The verdict was entered. The appeal has its own record.",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#appeal"
+        },
+        {
+          "label": "Places in the case",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#case-map"
+        },
+        {
+          "label": "Evidence dossier",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#evidence-summary"
+        },
+        {
+          "label": "Sources and corrections",
+          "url": "https://truecrimeworld.co.uk/tupac-shakur-case-review/#sources"
+        }
+      ]
+    },
+    {
       "id": "brian-thompson",
       "name": "Brian Thompson",
       "location": "Manhattan, United States",
