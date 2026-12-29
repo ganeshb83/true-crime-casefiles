@@ -38,6 +38,7 @@
     "india/punjab": [75.4, 30.8],
     "india/karnataka": [76.4, 14.8],
     "india/delhi": [77.2, 28.65],
+    "india/himachal-pradesh": [77.0,31.9],
     "india/assam": [92.9, 26.2],
     "india/telangana": [79.0, 18.2],
     "united-states": [-98, 39],
