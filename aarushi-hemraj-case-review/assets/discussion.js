@@ -6,10 +6,6 @@
   const retry = section.querySelector('.tc-discussion-retry');
   const status = section.querySelector('.tc-discussion-status');
   if (!container || !retry || !status) return;
-  if (section.dataset.repo === 'ganeshb83/true-crime-casefiles') {
-    status.textContent = 'Embedded comments are currently unavailable. Use GitHub Discussions or submit a correction.';
-    return;
-  }
 
   const root = document.documentElement;
   if (window.self !== window.top || ['embed', 'present', 'tcFramed'].some(key => root.dataset[key] === 'true')) {
@@ -21,7 +17,7 @@
     category: section.dataset.category, 'category-id': section.dataset.categoryId,
     mapping: section.dataset.mapping || 'specific', term: section.dataset.term, strict: section.dataset.strict,
     'reactions-enabled': '1', 'emit-metadata': '0', 'input-position': 'top',
-    theme: 'dark', lang: 'en', loading: 'eager'
+    theme: 'light', lang: 'en', loading: 'eager'
   };
   function load() {
     if (container.querySelector('iframe, script')) return;

@@ -80,8 +80,18 @@
   }
   accept.addEventListener("click",()=>choice("accepted"));
   decline.addEventListener("click",()=>choice("denied"));
-  close.addEventListener("click",()=>{panel.hidden=true;$("analytics-preferences").focus();});
-  $("analytics-preferences").addEventListener("click",()=>{
+  const preferences=$("analytics-preferences");
+  let openedFromPreferences=false;
+  close.addEventListener("click",()=>{
+    panel.hidden=true;
+    const focusTarget=openedFromPreferences ? preferences : (document.querySelector("main h1") || document.querySelector("h1"));
+    openedFromPreferences=false;
+    if(!focusTarget) return;
+    if(focusTarget!==preferences && !focusTarget.hasAttribute("tabindex")) focusTarget.setAttribute("tabindex","-1");
+    focusTarget.focus({preventScroll:true});
+  });
+  preferences.addEventListener("click",()=>{
+    openedFromPreferences=true;
     panel.hidden=false;
     if(blocked())suppress();else controls();
     (accept.disabled?close:accept).focus();
