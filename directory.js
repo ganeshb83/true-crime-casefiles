@@ -17,6 +17,8 @@
   const mapToggle = library.querySelector("#case-map-toggle");
   const mapPanel = library.querySelector("#library-map-panel");
   const mapStatus = library.querySelector("#library-map-status");
+  const overview = library.querySelector("#collection-map");
+  const overviewButtons = [...overview.querySelectorAll("[data-library-place]")];
   const mapContainer = library.querySelector("#library-map");
   const slug = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const fold = (value) => value.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
@@ -224,6 +226,15 @@
     const hasFilters = Boolean(words.length || place.value);
     if (!hasFilters && document.activeElement === clear) input.focus();
     clear.hidden = !hasFilters;
+    const countryCounts = groupBy(searched, (item) => item.countryKey);
+    for (const button of overviewButtons) {
+      const key = button.dataset.libraryPlace;
+      const count = countryCounts.get(key)?.length ?? 0;
+      button.querySelector("[data-pin-count]").textContent = count;
+      button.setAttribute("aria-label", places.get(key).name + ", " + count + " " + plural(count));
+      button.setAttribute("aria-pressed", String(place.value.split("/")[0] === key));
+      button.disabled = !count;
+    }
     if (map && isPlaces && !mapPanel.hidden) renderMap();
   }
 
@@ -323,10 +334,12 @@
     writeUrl("pushState");
     render();
   });
-  regions.addEventListener("click", (event) => {
-    const button = event.target.closest("[data-library-place]");
-    if (button) setPlace(button.dataset.libraryPlace);
-  });
+  for (const panel of [regions, overview]) {
+    panel.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-library-place]");
+      if (button) setPlace(button.dataset.libraryPlace);
+    });
+  }
   clear.addEventListener("click", () => {
     input.value = "";
     place.value = "";
@@ -344,6 +357,7 @@
   grid.hidden = true;
   groups.hidden = false;
   controls.hidden = false;
+  for (const element of overview.querySelectorAll("[hidden]")) element.hidden = false;
   readUrl();
   render();
   if (location.hash.startsWith("#case-year-")) document.getElementById(location.hash.slice(1))?.scrollIntoView();
