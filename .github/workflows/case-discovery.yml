@@ -1,0 +1,37 @@
+name: Case search discovery
+
+on:
+  push:
+    branches: [main]
+    paths: [case-index.json]
+  workflow_dispatch:
+    inputs:
+      case_ids:
+        description: Space-separated published case IDs
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      INDEXNOW_KEY: 48b0829747d243bdbc47cd03df657f64
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify case metadata and notify IndexNow after Pages deploys
+        env:
+          BEFORE: ${{ github.event.before }}
+          CASE_IDS: ${{ inputs.case_ids }}
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            read -r -a cases <<< "$CASE_IDS"
+            python3 scripts/check_search_release.py . "${cases[@]}" --live --indexnow-key "$INDEXNOW_KEY"
+          else
+            python3 scripts/check_search_release.py . --changed-from "$BEFORE" --live --indexnow-key "$INDEXNOW_KEY"
+          fi
