@@ -1,8 +1,8 @@
 {
   "status": "ready",
-  "generated_at": "2026-12-30T17:49:05.426378+00:00",
-  "visitors": 11,
-  "pageviews": 99,
+  "generated_at": "2026-12-30T23:48:57.495011+00:00",
+  "visitors": 12,
+  "pageviews": 100,
   "country_window_days": 30,
   "minimum_country_visitors": 5,
   "countries": [
@@ -12,7 +12,8 @@
     }
   ],
   "country_presence": [
-    "AU"
+    "AU",
+    "US"
   ],
   "city_window_days": 30,
   "minimum_city_visitors": 5,
