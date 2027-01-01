@@ -1,24 +1,80 @@
-name: Published library integrity
-on: [push, pull_request]
+name: Gated Pages release
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
-  library:
+  validate:
+    runs-on: ubuntu-latest
+    outputs:
+      base: ${{ steps.tests.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test library and changed search records
+        id: tests
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then BASE=$(git merge-base HEAD origin/main); fi
+          if [[ "$BASE" == "$GITHUB_SHA" ]]; then BASE=$(git rev-parse HEAD^); fi
+          python3 scripts/test_library.py
+          python3 scripts/check_search_release.py . --changed-from "$BASE"
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          path: .
+  source:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: read
+      contents: read
+    outputs:
+      mode: ${{ steps.pages.outputs.mode }}
+    steps:
+      - id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          [[ "$mode" == workflow || "$mode" == legacy ]]
+          echo "Pages source is $mode" >> "$GITHUB_STEP_SUMMARY"
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: [validate, source]
+    if: needs.source.outputs.mode == 'workflow'
+    concurrency: production-pages
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Reject superseded commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+      - id: publish
+        uses: actions/deploy-pages@v4
+  verify:
+    needs: [validate, source, deploy]
+    if: >-
+      !cancelled() && needs.validate.result == 'success' && needs.source.result == 'success' &&
+      (needs.deploy.result == 'success' || needs.source.outputs.mode == 'legacy')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Check every published case
-        env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: |
-          python3 scripts/test_library.py
-          if [[ "$BASE" =~ ^0+$ ]]; then BASE=""; fi
-          python3 scripts/check_library.py . ${BASE:+"$BASE"}
       - name: Verify deployed homepage, registry and sitemap
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         timeout-minutes: 8
         shell: bash
         run: |
@@ -35,3 +91,9 @@ jobs:
             sleep 15
           done
           exit 1
+      - name: Check live search records and notify IndexNow
+        if: github.event_name == 'push'
+        env:
+          BASE: ${{ needs.validate.outputs.base }}
+          INDEXNOW_KEY: 48b0829747d243bdbc47cd03df657f64
+        run: python3 scripts/check_search_release.py . --changed-from "$BASE" --live --indexnow-key "$INDEXNOW_KEY"

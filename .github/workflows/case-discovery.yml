@@ -1,9 +1,6 @@
 name: Case search discovery
 
 on:
-  push:
-    branches: [main]
-    paths: [case-index.json]
   workflow_dispatch:
     inputs:
       case_ids:
@@ -29,9 +26,5 @@ jobs:
           CASE_IDS: ${{ inputs.case_ids }}
         shell: bash
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
-            read -r -a cases <<< "$CASE_IDS"
-            python3 scripts/check_search_release.py . "${cases[@]}" --live --indexnow-key "$INDEXNOW_KEY"
-          else
-            python3 scripts/check_search_release.py . --changed-from "$BEFORE" --live --indexnow-key "$INDEXNOW_KEY"
-          fi
+          read -r -a cases <<< "$CASE_IDS"
+          python3 scripts/check_search_release.py . "${cases[@]}" --live --indexnow-key "$INDEXNOW_KEY"
