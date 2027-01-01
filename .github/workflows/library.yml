@@ -17,3 +17,21 @@ jobs:
           python3 scripts/test_library.py
           if [[ "$BASE" =~ ^0+$ ]]; then BASE=""; fi
           python3 scripts/check_library.py . ${BASE:+"$BASE"}
+      - name: Verify deployed homepage, registry and sitemap
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        timeout-minutes: 8
+        shell: bash
+        run: |
+          verify_live() {
+            for file in index.html case-index.json sitemap.xml; do
+              path="$file"
+              if [[ "$file" == index.html ]]; then path=""; fi
+              curl --fail --silent --show-error --max-time 20 "https://truecrimeworld.co.uk/$path?release=$GITHUB_SHA" -o "$RUNNER_TEMP/$file" || return 1
+              cmp "$file" "$RUNNER_TEMP/$file" || return 1
+            done
+          }
+          for attempt in {1..18}; do
+            if verify_live; then echo "Live library matches verified files"; exit 0; fi
+            sleep 15
+          done
+          exit 1
