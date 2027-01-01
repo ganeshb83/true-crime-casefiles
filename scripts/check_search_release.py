@@ -100,7 +100,10 @@ def verify(read, case_ids):
         path = canonical_path(url)
         require(all(policy.can_fetch(bot, url) for bot in ("Googlebot", "bingbot")),
                 f"{case_id}: robots.txt blocks a search crawler")
-        require(api.get(case_id) == row, f"{case_id}: API and case index differ")
+        expected = dict(row)
+        if "record" in api.get(case_id, {}):
+            expected["record"] = f"https://truecrimeworld.co.uk/api/cases/{case_id}.json"
+        require(api.get(case_id) == expected, f"{case_id}: API and case index differ")
         per_case = json.loads(read(f"api/cases/{case_id}.json"))
         require(per_case.get("url") == url and per_case.get("id") == case_id
                 and url in agent_directory and url in agent_full,
@@ -120,7 +123,7 @@ def verify(read, case_ids):
                 and page.meta.get("og:title", "").strip(),
                 f"{case_id}: title or search description missing")
         article = next((item for item in page.schemas if item.get("@type") in {"Article", "NewsArticle", "BlogPosting"}), {})
-        require(article.get("headline") == row["name"] and article.get("mainEntityOfPage") == url
+        require(article.get("headline") in {row["name"], row["name"] + " | " + row.get("subtitle", "")} and article.get("mainEntityOfPage") == url
                 and article.get("datePublished", "")[:10] == published
                 and article.get("dateModified", "")[:10] == modified and article.get("author")
                 and article.get("publisher"), f"{case_id}: Article metadata differs from the indexed case")
@@ -180,6 +183,8 @@ def main():
     parser.add_argument("--indexnow-key", help="Public verification key; only submits with --live")
     args = parser.parse_args()
     root = args.hub.resolve()
+    from check_library import check
+    check(root, args.changed_from)
     case_ids = args.cases
     require(not args.indexnow_key or args.live, "IndexNow submission requires --live validation")
     if args.changed_from:

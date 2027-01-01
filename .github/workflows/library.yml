@@ -1,0 +1,19 @@
+name: Published library integrity
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check every published case
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 scripts/test_library.py
+          if [[ "$BASE" =~ ^0+$ ]]; then BASE=""; fi
+          python3 scripts/check_library.py . ${BASE:+"$BASE"}
